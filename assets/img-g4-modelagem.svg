@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#1e1408"/>
+      <stop offset="100%" stop-color="#080604"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="50%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#c9763a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="45%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#c4956a"/>
+      <stop offset="100%" stop-color="#8b5e3c"/>
+    </radialGradient>
+    <linearGradient id="dough-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5efe1"/>
+      <stop offset="100%" stop-color="#e0d0b0"/>
+    </linearGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#warm)"/>
+
+  <!-- Flour atmosphere -->
+  <ellipse cx="300" cy="250" rx="220" ry="140" fill="#f5efe1" opacity="0.04" filter="url(#blur-heavy)"/>
+
+  <!-- Work bench -->
+  <rect x="0" y="430" width="600" height="170" fill="#1a0e06"/>
+  <rect x="0" y="430" width="600" height="4" fill="#c9763a" opacity="0.3"/>
+  <path d="M0 448 Q200 443 400 450 Q500 453 600 447" stroke="#2a1208" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M0 465 Q150 460 300 467 Q450 473 600 463" stroke="#2a1208" stroke-width="1" fill="none" opacity="0.4"/>
+
+  <!-- Multiple dough pieces being shaped -->
+  <!-- Row of shaped boules -->
+  <ellipse cx="110" cy="438" rx="55" ry="22" fill="#1a0e06" opacity="0.5" filter="url(#blur-soft)"/>
+  <ellipse cx="110" cy="428" rx="50" ry="18" fill="#c8a870" opacity="0.7"/>
+  <ellipse cx="110" cy="420" rx="44" ry="14" fill="#d4b880"/>
+  <ellipse cx="110" cy="415" rx="38" ry="10" fill="#e0c890"/>
+  <path d="M78 416 Q94 410 110 412 Q126 410 142 416" stroke="#b89060" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <ellipse cx="230" cy="438" rx="55" ry="22" fill="#1a0e06" opacity="0.5" filter="url(#blur-soft)"/>
+  <ellipse cx="230" cy="428" rx="50" ry="18" fill="#c8a870" opacity="0.7"/>
+  <ellipse cx="230" cy="420" rx="44" ry="14" fill="#d4b880"/>
+  <ellipse cx="230" cy="415" rx="38" ry="10" fill="#e0c890"/>
+  <path d="M198 416 Q214 410 230 412 Q246 410 262 416" stroke="#b89060" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <ellipse cx="370" cy="438" rx="55" ry="22" fill="#1a0e06" opacity="0.5" filter="url(#blur-soft)"/>
+  <ellipse cx="370" cy="428" rx="50" ry="18" fill="#c8a870" opacity="0.7"/>
+  <ellipse cx="370" cy="420" rx="44" ry="14" fill="#d4b880"/>
+  <ellipse cx="370" cy="415" rx="38" ry="10" fill="#e0c890"/>
+  <path d="M338 416 Q354 410 370 412 Q386 410 402 416" stroke="#b89060" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <ellipse cx="490" cy="438" rx="55" ry="22" fill="#1a0e06" opacity="0.5" filter="url(#blur-soft)"/>
+  <ellipse cx="490" cy="428" rx="50" ry="18" fill="#c8a870" opacity="0.7"/>
+  <ellipse cx="490" cy="420" rx="44" ry="14" fill="#d4b880"/>
+  <ellipse cx="490" cy="415" rx="38" ry="10" fill="#e0c890"/>
+  <path d="M458 416 Q474 410 490 412 Q506 410 522 416" stroke="#b89060" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <!-- Main dough being shaped — center focus -->
+  <ellipse cx="300" cy="395" rx="130" ry="50" fill="#1a0e06" opacity="0.4" filter="url(#blur-soft)"/>
+  <ellipse cx="300" cy="382" rx="122" ry="44" fill="#c8a870" opacity="0.8"/>
+  <ellipse cx="300" cy="370" rx="112" ry="36" fill="url(#dough-grad)"/>
+  <ellipse cx="300" cy="360" rx="100" ry="28" fill="#f5efe1"/>
+  <!-- Dough surface texture -->
+  <path d="M220 362 Q260 352 300 355 Q340 352 380 362" stroke="#e0d0b0" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M235 372 Q268 364 300 367 Q332 364 365 372" stroke="#e0d0b0" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <!-- Flour on dough -->
+  <ellipse cx="272" cy="356" rx="25" ry="9" fill="#fff" opacity="0.18"/>
+  <ellipse cx="335" cy="360" rx="20" ry="7" fill="#fff" opacity="0.14"/>
+
+  <!-- Hands shaping the main dough -->
+  <!-- Left hand from left side -->
+  <path d="M0 420 Q80 390 160 370" stroke="#c4956a" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M0 420 Q80 390 160 370" stroke="#a07040" stroke-width="32" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <!-- Left hand -->
+  <ellipse cx="175" cy="364" rx="48" ry="36" fill="url(#skin)" transform="rotate(-15 175 364)"/>
+  <path d="M148 345 Q142 325 152 310 Q163 298 174 306 Q168 320 172 336" fill="#c4956a"/>
+  <path d="M172 336 Q168 314 180 302 Q193 292 202 302 Q195 318 196 334" fill="#c4956a"/>
+  <path d="M196 334 Q196 312 208 302 Q221 294 228 306 Q220 320 218 336" fill="#c4956a"/>
+  <path d="M218 336 Q220 316 230 308 Q241 300 246 314 Q238 326 236 340" fill="#c4956a"/>
+  <path d="M148 345 Q130 358 128 376 Q131 392 145 390 Q158 386 162 370" fill="#c4956a"/>
+  <!-- Knuckles -->
+  <path d="M155 326 Q162 320 170 322" stroke="#8b5e3c" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M178 316 Q186 310 194 313" stroke="#8b5e3c" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M202 312 Q210 306 218 310" stroke="#8b5e3c" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M226 316 Q232 312 238 317" stroke="#8b5e3c" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Right hand from right side -->
+  <path d="M600 415 Q520 385 440 368" stroke="#b8784a" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M600 415 Q520 385 440 368" stroke="#8a5030" stroke-width="32" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <!-- Right hand -->
+  <ellipse cx="425" cy="362" rx="48" ry="36" fill="#b8784a" transform="rotate(15 425 362)"/>
+  <path d="M452 343 Q458 323 448 308 Q437 296 426 304 Q432 318 428 334" fill="#b8784a"/>
+  <path d="M428 334 Q432 312 420 300 Q407 290 398 300 Q405 316 404 332" fill="#b8784a"/>
+  <path d="M404 332 Q404 310 392 300 Q379 292 372 304 Q380 318 382 334" fill="#b8784a"/>
+  <path d="M382 334 Q380 314 370 306 Q359 298 354 312 Q362 324 364 338" fill="#b8784a"/>
+  <path d="M452 343 Q470 356 472 374 Q469 390 455 388 Q442 384 438 368" fill="#b8784a"/>
+  <!-- Knuckles right -->
+  <path d="M445 324 Q438 318 430 320" stroke="#7a4a28" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M422 314 Q414 308 406 311" stroke="#7a4a28" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M398 310 Q390 304 382 308" stroke="#7a4a28" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M374 314 Q368 310 362 315" stroke="#7a4a28" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Flour particles -->
+  <circle cx="200" cy="280" r="2" fill="#f5efe1" opacity="0.3"/>
+  <circle cx="240" cy="255" r="1.5" fill="#f5efe1" opacity="0.25"/>
+  <circle cx="180" cy="310" r="2.5" fill="#f5efe1" opacity="0.2"/>
+  <circle cx="400" cy="270" r="2" fill="#f5efe1" opacity="0.3"/>
+  <circle cx="430" cy="248" r="1.5" fill="#f5efe1" opacity="0.25"/>
+  <circle cx="460" cy="290" r="2" fill="#f5efe1" opacity="0.2"/>
+  <circle cx="300" cy="240" r="3" fill="#f5efe1" opacity="0.15"/>
+  <circle cx="140" cy="300" r="2" fill="#f5efe1" opacity="0.2"/>
+  <circle cx="500" cy="310" r="2.5" fill="#f5efe1" opacity="0.18"/>
+  <circle cx="350" cy="260" r="2" fill="#f5efe1" opacity="0.22"/>
+
+  <!-- Bench scraper tool -->
+  <rect x="490" y="340" width="6" height="80" rx="2" fill="#5a3820"/>
+  <rect x="484" y="340" width="18" height="45" rx="2" fill="#8a6040"/>
+  <rect x="484" y="340" width="18" height="45" rx="2" fill="none" stroke="#c9763a" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Caption -->
+  <rect x="0" y="560" width="600" height="40" fill="rgba(8,4,2,0.88)"/>
+  <line x1="0" y1="560" x2="600" y2="560" stroke="#c9763a" stroke-width="1" opacity="0.5"/>
+  <text x="300" y="584" font-family="Georgia, serif" font-size="12" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">Modelagem · 600 pães por dia</text>
+</svg>

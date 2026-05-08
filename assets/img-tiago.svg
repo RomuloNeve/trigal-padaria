@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#1e1208"/>
+      <stop offset="100%" stop-color="#0a0704"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="45%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#b8784a"/>
+      <stop offset="100%" stop-color="#7a4a28"/>
+    </radialGradient>
+    <radialGradient id="fire-glow" cx="50%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#e8763a" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#c9763a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="face-light" cx="30%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#e8943a" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e8943a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a1f17"/>
+      <stop offset="100%" stop-color="#1a1208"/>
+    </linearGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur-med"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <!-- Deep dark background — pre-dawn -->
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <!-- Fire glow from below -->
+  <rect width="600" height="750" fill="url(#fire-glow)"/>
+  <!-- Face warm light -->
+  <rect width="600" height="750" fill="url(#face-light)"/>
+
+  <!-- Stars / pre-dawn atmosphere -->
+  <circle cx="80" cy="40" r="1.2" fill="#f5efe1" opacity="0.4"/>
+  <circle cx="150" cy="25" r="0.8" fill="#f5efe1" opacity="0.3"/>
+  <circle cx="220" cy="55" r="1" fill="#f5efe1" opacity="0.35"/>
+  <circle cx="480" cy="30" r="1.2" fill="#f5efe1" opacity="0.4"/>
+  <circle cx="540" cy="60" r="0.8" fill="#f5efe1" opacity="0.3"/>
+  <circle cx="420" cy="18" r="1" fill="#f5efe1" opacity="0.25"/>
+  <circle cx="350" cy="45" r="0.7" fill="#f5efe1" opacity="0.2"/>
+
+  <!-- Time stamp top right -->
+  <text x="560" y="35" font-family="monospace" font-size="11" fill="#c9763a" text-anchor="end" opacity="0.7" letter-spacing="1">03:47</text>
+  <circle cx="568" cy="30" r="3" fill="#c9763a" opacity="0.8"/>
+  <circle cx="568" cy="30" r="5" fill="none" stroke="#c9763a" stroke-width="1" opacity="0.4"/>
+
+  <!-- Oven glow at bottom -->
+  <ellipse cx="300" cy="780" rx="350" ry="180" fill="#e8763a" opacity="0.18" filter="url(#blur-heavy)"/>
+  <ellipse cx="300" cy="750" rx="250" ry="120" fill="#c9763a" opacity="0.12" filter="url(#blur-heavy)"/>
+
+  <!-- Oven door suggestion at bottom -->
+  <rect x="80" y="680" width="440" height="80" rx="8" fill="#1a0e08"/>
+  <rect x="90" y="688" width="420" height="64" rx="6" fill="#0e0804"/>
+  <!-- Oven fire glow through door -->
+  <rect x="95" y="693" width="410" height="54" rx="4" fill="#c9763a" opacity="0.08"/>
+  <ellipse cx="300" cy="720" rx="180" ry="25" fill="#e8763a" opacity="0.15"/>
+  <!-- Oven handle -->
+  <rect x="240" y="740" width="120" height="10" rx="5" fill="#3a2518"/>
+  <rect x="245" y="741" width="110" height="8" rx="4" fill="#2a1a10"/>
+
+  <!-- Body shadow -->
+  <ellipse cx="300" cy="700" rx="180" ry="50" fill="#0a0704" opacity="0.6"/>
+
+  <!-- Legs -->
+  <rect x="235" y="590" width="55" height="130" rx="8" fill="#1a1208"/>
+  <rect x="310" y="590" width="55" height="130" rx="8" fill="#1a1208"/>
+
+  <!-- Torso — dark work shirt -->
+  <path d="M155 410 Q155 370 195 350 L300 330 L405 350 Q445 370 445 410 L455 640 Q455 660 435 660 L165 660 Q145 660 145 640 Z" fill="url(#shirt)"/>
+
+  <!-- Rolled up sleeves -->
+  <path d="M155 410 L165 480" stroke="#2a1f17" stroke-width="2" fill="none"/>
+  <path d="M445 410 L435 480" stroke="#2a1f17" stroke-width="2" fill="none"/>
+  <!-- Sleeve roll cuffs -->
+  <path d="M148 430 Q152 425 165 428 Q178 431 182 436" stroke="#3a2518" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M418 436 Q422 431 435 428 Q448 425 452 430" stroke="#3a2518" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Arms — muscular, forearms exposed -->
+  <path d="M158 415 Q118 455 108 510 Q103 548 125 568" stroke="#b8784a" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <path d="M442 415 Q482 455 492 510 Q497 548 475 568" stroke="#b8784a" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <!-- Arm shadow -->
+  <path d="M158 415 Q118 455 108 510 Q103 548 125 568" stroke="#7a4a28" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <path d="M442 415 Q482 455 492 510 Q497 548 475 568" stroke="#7a4a28" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Hands with oven paddle -->
+  <ellipse cx="122" cy="575" rx="28" ry="22" fill="#b8784a"/>
+  <ellipse cx="478" cy="575" rx="28" ry="22" fill="#b8784a"/>
+
+  <!-- Oven peel / paddle -->
+  <rect x="115" y="560" width="370" height="18" rx="4" fill="#3a2518"/>
+  <rect x="115" y="562" width="370" height="14" rx="3" fill="#4a3020"/>
+  <!-- Paddle head -->
+  <ellipse cx="300" cy="540" rx="140" ry="30" fill="#3a2518"/>
+  <ellipse cx="300" cy="535" rx="135" ry="26" fill="#4a3020"/>
+  <!-- Bread on paddle -->
+  <ellipse cx="300" cy="525" rx="110" ry="22" fill="#8b4a1a"/>
+  <ellipse cx="300" cy="518" rx="104" ry="18" fill="#c9763a"/>
+  <ellipse cx="300" cy="513" rx="96" ry="14" fill="#d4843f"/>
+  <!-- Scoring on bread -->
+  <path d="M230 514 Q265 506 300 508 Q335 506 370 514" stroke="#8b4a1a" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M250 520 Q275 513 300 515 Q325 513 350 520" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <!-- Bread glow from oven heat -->
+  <ellipse cx="270" cy="510" rx="35" ry="10" fill="#e8943a" opacity="0.3"/>
+
+  <!-- Neck -->
+  <path d="M265 368 Q265 338 300 330 Q335 338 335 368 L335 390 Q300 400 265 390 Z" fill="url(#skin)"/>
+
+  <!-- Head -->
+  <ellipse cx="300" cy="278" rx="92" ry="98" fill="url(#skin)"/>
+  <!-- Fire light on face -->
+  <ellipse cx="300" cy="320" rx="70" ry="60" fill="#e8763a" opacity="0.08"/>
+  <!-- Shadow side -->
+  <ellipse cx="360" cy="278" rx="48" ry="88" fill="#7a4a28" opacity="0.22"/>
+
+  <!-- Short dark hair -->
+  <ellipse cx="300" cy="192" rx="92" ry="48" fill="#1a0e08"/>
+  <path d="M208 250 Q205 215 212 188 Q235 162 300 158 Q365 162 388 188 Q395 215 392 250" fill="#1a0e08"/>
+  <!-- Hair texture -->
+  <path d="M225 195 Q240 185 260 188" stroke="#2a1208" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M270 182 Q290 175 310 178" stroke="#2a1208" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M340 188 Q360 185 375 195" stroke="#2a1208" stroke-width="2" fill="none" opacity="0.5"/>
+  <!-- Short beard / stubble -->
+  <path d="M255 355 Q270 368 300 372 Q330 368 345 355" stroke="#2a1208" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M248 340 Q252 355 255 365" stroke="#2a1208" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <path d="M352 340 Q348 355 345 365" stroke="#2a1208" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Ears -->
+  <ellipse cx="208" cy="285" rx="15" ry="19" fill="#b8784a"/>
+  <ellipse cx="392" cy="285" rx="15" ry="19" fill="#b8784a"/>
+  <ellipse cx="208" cy="285" rx="8" ry="11" fill="#8a5830" opacity="0.4"/>
+
+  <!-- Eyes — intense, focused -->
+  <ellipse cx="268" cy="278" rx="17" ry="14" fill="#1a0e08"/>
+  <ellipse cx="332" cy="278" rx="17" ry="14" fill="#1a0e08"/>
+  <ellipse cx="268" cy="278" rx="11" ry="11" fill="#3a2010"/>
+  <ellipse cx="332" cy="278" rx="11" ry="11" fill="#3a2010"/>
+  <ellipse cx="268" cy="278" rx="6" ry="6" fill="#0a0704"/>
+  <ellipse cx="332" cy="278" rx="6" ry="6" fill="#0a0704"/>
+  <!-- Fire reflection in eyes -->
+  <ellipse cx="272" cy="274" rx="3.5" ry="3.5" fill="#fff" opacity="0.8"/>
+  <ellipse cx="336" cy="274" rx="3.5" ry="3.5" fill="#fff" opacity="0.8"/>
+  <ellipse cx="264" cy="281" rx="2" ry="2" fill="#e8763a" opacity="0.4"/>
+  <ellipse cx="328" cy="281" rx="2" ry="2" fill="#e8763a" opacity="0.4"/>
+
+  <!-- Eyebrows — thick, furrowed -->
+  <path d="M248 262 Q268 253 288 258" stroke="#1a0e08" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M312 258 Q332 253 352 262" stroke="#1a0e08" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <!-- Frown line between brows -->
+  <path d="M292 260 Q300 255 308 260" stroke="#1a0e08" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Nose — strong -->
+  <path d="M292 292 Q284 310 288 320 Q300 326 312 320 Q316 310 308 292" fill="#8a5830" opacity="0.3"/>
+  <ellipse cx="289" cy="319" rx="6" ry="4" fill="#6a4020" opacity="0.35"/>
+  <ellipse cx="311" cy="319" rx="6" ry="4" fill="#6a4020" opacity="0.35"/>
+
+  <!-- Mouth — determined, slight set -->
+  <path d="M278 338 Q300 344 322 338" stroke="#6a3818" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M282 338 Q300 342 318 338 Q308 340 300 341 Q292 340 282 338 Z" fill="#8a4828" opacity="0.5"/>
+
+  <!-- Sweat on brow — working hard -->
+  <ellipse cx="255" cy="255" rx="3" ry="4" fill="#c4956a" opacity="0.5"/>
+  <ellipse cx="348" cy="258" rx="2.5" ry="3.5" fill="#c4956a" opacity="0.4"/>
+
+  <!-- Bandana / headband -->
+  <path d="M210 225 Q250 210 300 208 Q350 210 390 225 L388 245 Q350 232 300 230 Q250 232 212 245 Z" fill="#c9763a" opacity="0.85"/>
+  <!-- Bandana knot at back -->
+  <ellipse cx="390" cy="235" rx="12" ry="8" fill="#a35a26"/>
+  <!-- Bandana pattern -->
+  <path d="M225 228 Q250 222 275 225" stroke="#a35a26" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M325 225 Q350 222 375 228" stroke="#a35a26" stroke-width="1" fill="none" opacity="0.4"/>
+
+  <!-- Flour/ash on shirt -->
+  <ellipse cx="240" cy="430" rx="18" ry="10" fill="#f5efe1" opacity="0.08"/>
+  <ellipse cx="360" cy="460" rx="14" ry="8" fill="#f5efe1" opacity="0.06"/>
+  <ellipse cx="295" cy="500" rx="20" ry="8" fill="#f5efe1" opacity="0.07"/>
+
+  <!-- Bottom name bar -->
+  <rect x="0" y="695" width="600" height="55" fill="rgba(8,5,2,0.92)"/>
+  <line x1="0" y1="695" x2="600" y2="695" stroke="#c9763a" stroke-width="1.5" opacity="0.6"/>
+  <text x="300" y="720" font-family="Georgia, serif" font-size="15" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">Tiago Andrade</text>
+  <text x="300" y="738" font-family="Arial, sans-serif" font-size="9" fill="#a17a52" text-anchor="middle" letter-spacing="2.5">FORNEIRO · TURNO DA MADRUGADA</text>
+</svg>

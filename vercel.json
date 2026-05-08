@@ -1,0 +1,7 @@
+{
+  "name": "trigal-padaria",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/", "destination": "/Trigal.html" }
+  ]
+}

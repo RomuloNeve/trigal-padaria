@@ -1,0 +1,451 @@
+/* ===== Trigal — Premium Visual Layer (inspirado nos design systems de referência) ===== */
+
+/* ─── SCROLLBAR CUSTOMIZADA (glass-effect2) ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--soot-deep); }
+::-webkit-scrollbar-thumb {
+  background: rgba(201,118,58,0.35);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--terra); }
+
+/* ─── NOISE OVERLAY GLOBAL (glass-effect2) ─── */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  mix-blend-mode: overlay;
+}
+
+/* ─── BACKGROUND GRID SUTIL (flux-motion) ─── */
+.hero::before,
+.metodo::before,
+.newsletter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(232,220,196,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232,220,196,0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+}
+
+/* ─── GLOW BLOBS (volta-ev) ─── */
+.hero__glow {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+.hero__glow--1 {
+  width: 600px; height: 600px;
+  top: -200px; right: -100px;
+  background: radial-gradient(circle, rgba(201,118,58,0.12) 0%, transparent 70%);
+}
+.hero__glow--2 {
+  width: 400px; height: 400px;
+  bottom: 0; left: -100px;
+  background: radial-gradient(circle, rgba(122,86,56,0.15) 0%, transparent 70%);
+}
+
+/* ─── HERO TITLE GRADIENT (volta-ev / canvas-visual) ─── */
+.hero__title .italic-serif {
+  background: linear-gradient(135deg, var(--terra) 0%, var(--ember) 50%, var(--crema-warm) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── GLASS PANEL MIXIN (glass-effect2) ─── */
+.glass {
+  background: rgba(255,255,255,0.025);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border-top: 1px solid rgba(232,220,196,0.12);
+  border-left: 1px solid rgba(232,220,196,0.07);
+  border-right: 1px solid rgba(232,220,196,0.07);
+  border-bottom: 1px solid rgba(232,220,196,0.04);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+}
+.glass:hover {
+  background: rgba(255,255,255,0.04);
+  border-top-color: rgba(232,220,196,0.22);
+}
+
+/* ─── STEPS — glass cards (glass-effect2 + volta-ev) ─── */
+.step {
+  background: rgba(14,10,7,0.6) !important;
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid rgba(232,220,196,0.07);
+  border-top: 1px solid rgba(232,220,196,0.13);
+  box-shadow:
+    0 4px 24px rgba(0,0,0,0.3),
+    inset 0 1px 0 rgba(232,220,196,0.06);
+  transition: border-color 0.4s, box-shadow 0.4s, transform 0.4s var(--ease-out), background 0.4s !important;
+}
+.step:hover {
+  background: rgba(201,118,58,0.06) !important;
+  border-color: rgba(201,118,58,0.3) !important;
+  box-shadow:
+    0 8px 40px rgba(0,0,0,0.4),
+    0 0 0 1px rgba(201,118,58,0.15),
+    inset 0 1px 0 rgba(201,118,58,0.1);
+  transform: translateY(-6px) !important;
+}
+.step--final:hover {
+  border-color: rgba(201,118,58,0.5) !important;
+  box-shadow:
+    0 8px 40px rgba(201,118,58,0.15),
+    0 0 0 1px rgba(201,118,58,0.25),
+    inset 0 1px 0 rgba(201,118,58,0.15);
+}
+
+/* ─── SHIMMER BORDER (fluxora / canvas-visual) ─── */
+.shimmer-border {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from calc(270deg - 45deg),
+    transparent 0,
+    var(--terra) 90deg,
+    transparent 90deg
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: shimmer-rotate 4s linear infinite;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.shimmer-border:hover::before { opacity: 1; }
+@keyframes shimmer-rotate {
+  to { transform: rotate(360deg); }
+}
+
+/* ─── CLUBE CARDS — glass + shimmer (volta-ev + fluxora) ─── */
+.clube__card {
+  background: rgba(14,10,7,0.55) !important;
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(232,220,196,0.08) !important;
+  border-top: 1px solid rgba(232,220,196,0.15) !important;
+  box-shadow:
+    0 4px 32px rgba(0,0,0,0.4),
+    inset 0 1px 0 rgba(232,220,196,0.07);
+  transition: border-color 0.4s, box-shadow 0.5s, transform 0.5s var(--ease-out) !important;
+}
+.clube__card:hover {
+  border-color: rgba(201,118,58,0.35) !important;
+  border-top-color: rgba(201,118,58,0.5) !important;
+  box-shadow:
+    0 16px 60px rgba(0,0,0,0.5),
+    0 0 0 1px rgba(201,118,58,0.2),
+    inset 0 1px 0 rgba(201,118,58,0.12);
+  transform: translateY(-8px) !important;
+}
+.clube__card--featured {
+  background: rgba(201,118,58,0.08) !important;
+  border-color: rgba(201,118,58,0.25) !important;
+  border-top-color: rgba(201,118,58,0.45) !important;
+  box-shadow:
+    0 8px 48px rgba(201,118,58,0.12),
+    0 0 0 1px rgba(201,118,58,0.15),
+    inset 0 1px 0 rgba(201,118,58,0.15) !important;
+}
+.clube__card--featured:hover {
+  box-shadow:
+    0 20px 80px rgba(201,118,58,0.2),
+    0 0 0 1px rgba(201,118,58,0.35),
+    inset 0 1px 0 rgba(201,118,58,0.2) !important;
+}
+
+/* ─── GLOW BLOB nos cards do clube ─── */
+.clube__card--featured::after {
+  content: "";
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(201,118,58,0.15) 0%, transparent 70%);
+  filter: blur(30px);
+  pointer-events: none;
+  z-index: 0;
+}
+.clube__card > * { position: relative; z-index: 1; }
+
+/* ─── PADEIRO CARDS — glass hover (glass-effect2) ─── */
+.padeiro {
+  position: relative;
+}
+.padeiro::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(14,10,7,0.85) 100%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.padeiro:hover::after { opacity: 1; }
+.padeiro__caption {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.4s var(--ease-out);
+}
+.padeiro:hover .padeiro__caption { transform: translateY(-4px); }
+
+/* ─── QUOTE CARDS — glass (glass-effect2) ─── */
+.quote-card {
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(26,20,16,0.2);
+  border-top: 2px solid var(--terra-deep);
+  padding: 32px;
+  transition: background 0.3s, border-color 0.3s, transform 0.4s var(--ease-out);
+}
+.quote-card:hover {
+  background: rgba(201,118,58,0.04);
+  border-top-color: var(--terra);
+  transform: translateY(-4px);
+}
+
+/* ─── NAV GLASS (volta-ev) ─── */
+.nav.is-scrolled {
+  background: rgba(14,10,7,0.7) !important;
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+  border-bottom: 1px solid rgba(232,220,196,0.07) !important;
+  box-shadow: 0 1px 0 rgba(232,220,196,0.04), 0 4px 24px rgba(0,0,0,0.3);
+}
+
+/* ─── NEWSLETTER — glass card (glass-effect2) ─── */
+.newsletter__inner {
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(232,220,196,0.08);
+  border-top: 1px solid rgba(232,220,196,0.15);
+  padding: clamp(40px, 6vw, 80px);
+  box-shadow:
+    0 8px 48px rgba(0,0,0,0.4),
+    inset 0 1px 0 rgba(232,220,196,0.06);
+}
+
+/* ─── ENCOMENDAS LIST — glass items ─── */
+.encomendas__list li {
+  background: rgba(255,255,255,0.015);
+  border: 1px solid rgba(232,220,196,0.07) !important;
+  border-left: 2px solid transparent !important;
+  padding: 20px 24px !important;
+  transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease-out), padding-left 0.3s !important;
+}
+.encomendas__list li:hover {
+  background: rgba(201,118,58,0.05);
+  border-left-color: var(--terra) !important;
+  transform: translateX(6px);
+}
+
+/* ─── TIMELINE — glass items ─── */
+.tl {
+  background: rgba(255,255,255,0.01);
+  transition: background 0.3s, padding-left 0.4s var(--ease-out);
+  padding-left: clamp(20px, 4vw, 40px);
+  border-radius: 2px;
+}
+.tl:hover {
+  background: rgba(201,118,58,0.04);
+  padding-left: calc(clamp(20px, 4vw, 40px) + 8px);
+}
+
+/* ─── VISITE MAP — glass (glass-effect2) ─── */
+.visite__map {
+  background: rgba(14,10,7,0.6) !important;
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid rgba(232,220,196,0.08) !important;
+  border-top: 1px solid rgba(232,220,196,0.15) !important;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(232,220,196,0.06);
+  transition: border-color 0.4s, box-shadow 0.4s;
+}
+.visite__map:hover {
+  border-color: rgba(201,118,58,0.25) !important;
+  box-shadow: 0 12px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(201,118,58,0.1), inset 0 1px 0 rgba(201,118,58,0.08);
+}
+
+/* ─── MENU ITEMS — glass hover ─── */
+.item:hover {
+  background: rgba(201,118,58,0.05) !important;
+  box-shadow: inset 2px 0 0 var(--terra);
+}
+
+/* ─── FOOTER — glass brand ─── */
+.footer__brand {
+  padding: 32px;
+  background: rgba(255,255,255,0.015);
+  border: 1px solid rgba(232,220,196,0.07);
+  border-top: 1px solid rgba(232,220,196,0.12);
+}
+
+/* ─── SECTION DIVIDERS — mask fade (canvas-visual) ─── */
+.manifesto,
+.metodo,
+.cardapio,
+.padeiros,
+.historia,
+.galeria,
+.imprensa,
+.clube,
+.encomendas,
+.visite,
+.newsletter {
+  position: relative;
+}
+.manifesto::after,
+.cardapio::after,
+.imprensa::after {
+  content: "";
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, transparent, rgba(14,10,7,0.6));
+  pointer-events: none;
+}
+
+/* ─── HERO BADGE — glass pill (volta-ev) ─── */
+.hero__meta {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(232,220,196,0.1);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+/* ─── MARQUEE — glass strip ─── */
+.marquee {
+  background: rgba(14,10,7,0.8) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-block: 1px solid rgba(232,220,196,0.08) !important;
+  box-shadow: 0 1px 0 rgba(232,220,196,0.04);
+}
+
+/* ─── GALERIA GRID — glass hover ─── */
+.galeria__grid > * {
+  transition: transform 0.5s var(--ease-out), filter 0.5s, box-shadow 0.5s;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.galeria__grid > *:hover {
+  transform: scale(1.03);
+  filter: brightness(1.1) saturate(1.1);
+  box-shadow: 0 12px 48px rgba(0,0,0,0.6), 0 0 0 1px rgba(201,118,58,0.2);
+  z-index: 2;
+}
+
+/* ─── IMPRENSA LOGOS — glass strip ─── */
+.imprensa__logos {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(26,20,16,0.15) !important;
+  padding: 28px clamp(20px, 4vw, 48px) !important;
+}
+.imprensa__logos span {
+  transition: color 0.3s, opacity 0.3s;
+  opacity: 0.6;
+}
+.imprensa__logos span:hover { opacity: 1; color: var(--terra-deep); }
+
+/* ─── SECTION NUMBERS — glow (volta-ev) ─── */
+.eyebrow .num {
+  text-shadow: 0 0 20px rgba(201,118,58,0.4);
+}
+
+/* ─── HERO SCROLL INDICATOR — glass ─── */
+.hero__scroll {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(232,220,196,0.1);
+  padding: 12px 16px;
+  border-radius: 4px;
+  transition: background 0.3s, border-color 0.3s;
+}
+.hero__scroll:hover {
+  background: rgba(201,118,58,0.08);
+  border-color: rgba(201,118,58,0.3);
+}
+
+/* ─── LOADING PROGRESS BAR (glass-effect2) ─── */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--soot-deep);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  transition: opacity 0.8s var(--ease-out), visibility 0.8s;
+}
+.page-loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.page-loader__brand {
+  font-family: var(--ff-display);
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  color: var(--bone);
+}
+.page-loader__brand span { color: var(--terra); }
+.page-loader__bar {
+  width: 200px;
+  height: 1px;
+  background: rgba(232,220,196,0.1);
+  position: relative;
+  overflow: hidden;
+}
+.page-loader__progress {
+  position: absolute;
+  left: 0; top: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--terra), var(--ember));
+  width: 0%;
+  transition: width 0.4s var(--ease-out);
+  box-shadow: 0 0 8px var(--terra);
+}
+.page-loader__label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rye-light);
+}
+
+/* ─── REDUCED MOTION — desativa tudo ─── */
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-border::before { animation: none !important; }
+  .page-loader { display: none !important; }
+}

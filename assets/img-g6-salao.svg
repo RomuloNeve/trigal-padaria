@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="85%">
+      <stop offset="0%" stop-color="#221808"/>
+      <stop offset="100%" stop-color="#0a0804"/>
+    </radialGradient>
+    <radialGradient id="morning-light" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#f0d890" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f0d890" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm-glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#c9763a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="counter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a1e10"/>
+      <stop offset="100%" stop-color="#1a1008"/>
+    </linearGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#morning-light)"/>
+  <rect width="800" height="500" fill="url(#warm-glow)"/>
+
+  <!-- Morning light from window top-left -->
+  <ellipse cx="100" cy="0" rx="300" ry="200" fill="#f0d890" opacity="0.06" filter="url(#blur-heavy)"/>
+
+  <!-- Back wall -->
+  <rect x="0" y="0" width="800" height="320" fill="#120e08"/>
+  <!-- Wall texture — subtle brick/plaster -->
+  <path d="M0 80 Q200 76 400 80 Q600 84 800 78" stroke="#1e1608" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M0 160 Q200 156 400 160 Q600 164 800 158" stroke="#1e1608" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M0 240 Q200 236 400 240 Q600 244 800 238" stroke="#1e1608" stroke-width="1" fill="none" opacity="0.5"/>
+
+  <!-- Window — morning light streaming in -->
+  <rect x="60" y="30" width="140" height="180" rx="4" fill="#1a1408"/>
+  <rect x="65" y="35" width="130" height="170" rx="3" fill="#f0d890" opacity="0.08"/>
+  <!-- Window panes -->
+  <line x1="130" y1="35" x2="130" y2="205" stroke="#2a1e10" stroke-width="3"/>
+  <line x1="65" y1="120" x2="195" y2="120" stroke="#2a1e10" stroke-width="3"/>
+  <!-- Window light rays -->
+  <path d="M65 35 L200 320" stroke="#f0d890" stroke-width="40" fill="none" opacity="0.04"/>
+  <path d="M130 35 L280 320" stroke="#f0d890" stroke-width="30" fill="none" opacity="0.03"/>
+  <path d="M195 35 L340 320" stroke="#f0d890" stroke-width="20" fill="none" opacity="0.025"/>
+
+  <!-- Shelves on back wall -->
+  <rect x="260" y="60" width="480" height="12" rx="3" fill="#2a1a0a"/>
+  <rect x="260" y="140" width="480" height="12" rx="3" fill="#2a1a0a"/>
+  <rect x="260" y="220" width="480" height="12" rx="3" fill="#2a1a0a"/>
+
+  <!-- Bread on shelves -->
+  <!-- Top shelf -->
+  <ellipse cx="320" cy="60" rx="40" ry="14" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="320" cy="54" rx="36" ry="10" fill="#c9763a"/>
+  <ellipse cx="320" cy="50" rx="30" ry="7" fill="#d4843f"/>
+  <path d="M292 51 Q306 46 320 48 Q334 46 348 51" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <ellipse cx="420" cy="60" rx="45" ry="15" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="420" cy="53" rx="40" ry="11" fill="#c9763a"/>
+  <ellipse cx="420" cy="48" rx="34" ry="8" fill="#d4843f"/>
+  <path d="M390 49 Q405 44 420 46 Q435 44 450 49" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <ellipse cx="530" cy="60" rx="42" ry="14" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="530" cy="54" rx="38" ry="10" fill="#c9763a"/>
+  <ellipse cx="530" cy="49" rx="32" ry="7" fill="#d4843f"/>
+
+  <ellipse cx="640" cy="60" rx="38" ry="13" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="640" cy="54" rx="34" ry="9" fill="#c9763a"/>
+  <ellipse cx="640" cy="49" rx="28" ry="6" fill="#d4843f"/>
+
+  <ellipse cx="720" cy="60" rx="35" ry="12" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="720" cy="54" rx="31" ry="9" fill="#c9763a"/>
+
+  <!-- Middle shelf -->
+  <ellipse cx="290" cy="140" rx="38" ry="13" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="290" cy="134" rx="34" ry="9" fill="#c9763a"/>
+  <ellipse cx="290" cy="129" rx="28" ry="6" fill="#d4843f"/>
+
+  <ellipse cx="380" cy="140" rx="50" ry="16" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="380" cy="132" rx="45" ry="12" fill="#c9763a"/>
+  <ellipse cx="380" cy="126" rx="38" ry="8" fill="#d4843f"/>
+  <path d="M348 127 Q364 121 380 123 Q396 121 412 127" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <ellipse cx="490" cy="140" rx="44" ry="14" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="490" cy="134" rx="40" ry="10" fill="#c9763a"/>
+  <ellipse cx="490" cy="129" rx="34" ry="7" fill="#d4843f"/>
+
+  <ellipse cx="590" cy="140" rx="40" ry="13" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="590" cy="134" rx="36" ry="9" fill="#c9763a"/>
+
+  <ellipse cx="680" cy="140" rx="48" ry="15" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="680" cy="133" rx="43" ry="11" fill="#c9763a"/>
+  <ellipse cx="680" cy="127" rx="36" ry="8" fill="#d4843f"/>
+
+  <ellipse cx="740" cy="140" rx="35" ry="12" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="740" cy="134" rx="31" ry="8" fill="#c9763a"/>
+
+  <!-- Bottom shelf -->
+  <ellipse cx="300" cy="220" rx="55" ry="18" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="300" cy="211" rx="50" ry="13" fill="#c9763a"/>
+  <ellipse cx="300" cy="204" rx="42" ry="9" fill="#d4843f"/>
+  <path d="M262 205 Q281 198 300 200 Q319 198 338 205" stroke="#8b4a1a" stroke-width="2" fill="none" opacity="0.5"/>
+
+  <ellipse cx="420" cy="220" rx="48" ry="16" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="420" cy="212" rx="43" ry="12" fill="#c9763a"/>
+  <ellipse cx="420" cy="206" rx="36" ry="8" fill="#d4843f"/>
+
+  <ellipse cx="530" cy="220" rx="52" ry="17" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="530" cy="211" rx="47" ry="13" fill="#c9763a"/>
+  <ellipse cx="530" cy="205" rx="40" ry="9" fill="#d4843f"/>
+
+  <ellipse cx="650" cy="220" rx="45" ry="15" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="650" cy="212" rx="40" ry="11" fill="#c9763a"/>
+  <ellipse cx="650" cy="207" rx="34" ry="7" fill="#d4843f"/>
+
+  <ellipse cx="740" cy="220" rx="38" ry="13" fill="#8b4a1a" opacity="0.7"/>
+  <ellipse cx="740" cy="213" rx="34" ry="9" fill="#c9763a"/>
+
+  <!-- Counter / balcão -->
+  <rect x="0" y="310" width="800" height="190" fill="url(#counter)"/>
+  <rect x="0" y="310" width="800" height="5" fill="#c9763a" opacity="0.4"/>
+  <!-- Counter wood grain -->
+  <path d="M0 328 Q200 323 400 330 Q600 336 800 326" stroke="#3a2010" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M0 348 Q150 343 300 350 Q500 356 800 344" stroke="#3a2010" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M0 368 Q250 363 500 370 Q650 373 800 366" stroke="#3a2010" stroke-width="0.8" fill="none" opacity="0.3"/>
+
+  <!-- Bread on counter -->
+  <ellipse cx="200" cy="314" rx="90" ry="24" fill="#5a2a08" opacity="0.5"/>
+  <ellipse cx="200" cy="304" rx="84" ry="18" fill="#8b4a1a"/>
+  <ellipse cx="200" cy="295" rx="76" ry="13" fill="#c9763a"/>
+  <ellipse cx="200" cy="288" rx="66" ry="9" fill="#d4843f"/>
+  <path d="M148 289 Q174 282 200 284 Q226 282 252 289" stroke="#8b4a1a" stroke-width="2" fill="none" opacity="0.5"/>
+  <ellipse cx="178" cy="285" rx="22" ry="7" fill="#e8943a" opacity="0.3"/>
+
+  <!-- Baguettes on counter -->
+  <ellipse cx="500" cy="316" rx="160" ry="14" fill="#5a2a08" opacity="0.4"/>
+  <rect x="345" y="296" width="310" height="22" rx="11" fill="#8b4a1a"/>
+  <rect x="350" y="298" width="300" height="18" rx="9" fill="#c9763a"/>
+  <rect x="355" y="300" width="290" height="14" rx="7" fill="#d4843f"/>
+  <path d="M360 302 Q500 296 640 302" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <ellipse cx="440" cy="300" rx="30" ry="6" fill="#e8943a" opacity="0.25"/>
+
+  <!-- Second baguette -->
+  <rect x="345" y="316" width="310" height="20" rx="10" fill="#8b4a1a" opacity="0.8"/>
+  <rect x="350" y="318" width="300" height="16" rx="8" fill="#c9763a" opacity="0.9"/>
+  <path d="M360 320 Q500 314 640 320" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Paper bags -->
+  <rect x="660" y="280" width="50" height="50" rx="3" fill="#e8dcc4" opacity="0.8"/>
+  <rect x="663" y="283" width="44" height="44" rx="2" fill="#f0e6d0" opacity="0.9"/>
+  <path d="M663 295 Q685 290 707 295" stroke="#c9763a" stroke-width="1" fill="none" opacity="0.4"/>
+  <text x="685" y="312" font-family="Georgia, serif" font-size="8" fill="#c9763a" text-anchor="middle" font-style="italic" opacity="0.7">Trigal</text>
+
+  <rect x="720" y="275" width="50" height="55" rx="3" fill="#e8dcc4" opacity="0.75"/>
+  <rect x="723" y="278" width="44" height="49" rx="2" fill="#f0e6d0" opacity="0.85"/>
+  <text x="745" y="308" font-family="Georgia, serif" font-size="8" fill="#c9763a" text-anchor="middle" font-style="italic" opacity="0.7">Trigal</text>
+
+  <!-- Chalkboard price sign -->
+  <rect x="30" y="260" width="120" height="60" rx="4" fill="#1a1208"/>
+  <rect x="33" y="263" width="114" height="54" rx="3" fill="#1e1610"/>
+  <text x="90" y="283" font-family="Georgia, serif" font-size="9" fill="#c9763a" text-anchor="middle" font-style="italic" opacity="0.8">Pão da casa</text>
+  <text x="90" y="298" font-family="Georgia, serif" font-size="14" fill="#f5efe1" text-anchor="middle" font-weight="bold" opacity="0.9">R$ 32</text>
+  <text x="90" y="310" font-family="Arial, sans-serif" font-size="7" fill="#a17a52" text-anchor="middle" letter-spacing="1" opacity="0.7">600g · fornada 06h</text>
+
+  <!-- Time stamp -->
+  <rect x="20" y="18" width="90" height="28" rx="4" fill="rgba(0,0,0,0.6)"/>
+  <circle cx="32" cy="32" r="4" fill="#c9763a" opacity="0.9"/>
+  <text x="44" y="37" font-family="monospace" font-size="12" fill="#f5efe1" opacity="0.9" letter-spacing="1">07:12</text>
+
+  <!-- Caption -->
+  <rect x="0" y="460" width="800" height="40" fill="rgba(8,4,2,0.88)"/>
+  <line x1="0" y1="460" x2="800" y2="460" stroke="#c9763a" stroke-width="1" opacity="0.5"/>
+  <text x="400" y="484" font-family="Georgia, serif" font-size="12" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">Salão · 07h · primeira fornada esgotada</text>
+</svg>

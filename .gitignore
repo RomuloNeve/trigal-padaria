@@ -1,0 +1,11 @@
+# Uploads temporários
+uploads/
+.claude/
+
+# Imagens originais na raiz (já copiadas para assets/)
+*.png
+!assets/*.png
+
+# OS
+.DS_Store
+Thumbs.db

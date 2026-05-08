@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#1e1208"/>
+      <stop offset="100%" stop-color="#080604"/>
+    </radialGradient>
+    <radialGradient id="jar-light" cx="35%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#f0e6d0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f0e6d0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="madre-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#c9763a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass-jar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a1208" stop-opacity="0.8"/>
+      <stop offset="20%" stop-color="#f0e6d0" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#f0e6d0" stop-opacity="0.04"/>
+      <stop offset="80%" stop-color="#f0e6d0" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1a1208" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="madre-color" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c8a870"/>
+      <stop offset="40%" stop-color="#a07840"/>
+      <stop offset="100%" stop-color="#6a4820"/>
+    </linearGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#madre-glow)"/>
+  <rect width="600" height="600" fill="url(#jar-light)"/>
+
+  <!-- Atmospheric background glow -->
+  <ellipse cx="300" cy="300" rx="200" ry="200" fill="#c9763a" opacity="0.06" filter="url(#blur-heavy)"/>
+
+  <!-- Wooden shelf/surface -->
+  <rect x="0" y="460" width="600" height="140" fill="#1a0e06"/>
+  <rect x="0" y="460" width="600" height="4" fill="#c9763a" opacity="0.3"/>
+  <path d="M0 475 Q150 470 300 477 Q450 483 600 475" stroke="#2a1208" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M0 492 Q200 487 400 494 Q500 497 600 490" stroke="#2a1208" stroke-width="1" fill="none" opacity="0.4"/>
+
+  <!-- Jar shadow -->
+  <ellipse cx="300" cy="468" rx="120" ry="20" fill="#080604" opacity="0.7" filter="url(#blur-soft)"/>
+
+  <!-- Glass jar — large mason jar -->
+  <!-- Jar base -->
+  <rect x="185" y="380" width="230" height="90" rx="8" fill="#1a1208" opacity="0.9"/>
+  <!-- Jar body -->
+  <rect x="178" y="160" width="244" height="230" rx="12" fill="#1a1208" opacity="0.85"/>
+  <!-- Jar neck -->
+  <rect x="195" y="140" width="210" height="30" rx="6" fill="#1a1208" opacity="0.9"/>
+  <!-- Jar lid -->
+  <rect x="188" y="125" width="224" height="22" rx="5" fill="#3a2818"/>
+  <rect x="192" y="127" width="216" height="18" rx="4" fill="#4a3020"/>
+  <!-- Lid band -->
+  <rect x="185" y="138" width="230" height="8" rx="3" fill="#2a1a10"/>
+  <!-- Lid center -->
+  <ellipse cx="300" cy="136" rx="80" ry="8" fill="#5a3820" opacity="0.6"/>
+
+  <!-- Madre inside jar — bubbly, alive -->
+  <!-- Base layer -->
+  <rect x="182" y="320" width="236" height="150" rx="0" fill="url(#madre-color)" opacity="0.9"/>
+  <!-- Bubbles and activity -->
+  <ellipse cx="300" cy="320" rx="118" ry="18" fill="#c8a870" opacity="0.7"/>
+  <!-- Bubble surface texture -->
+  <circle cx="240" cy="315" r="8" fill="#d4b880" opacity="0.6"/>
+  <circle cx="240" cy="315" r="5" fill="#e8cc90" opacity="0.4"/>
+  <circle cx="268" cy="308" r="6" fill="#d4b880" opacity="0.5"/>
+  <circle cx="268" cy="308" r="3.5" fill="#e8cc90" opacity="0.35"/>
+  <circle cx="300" cy="312" r="10" fill="#d4b880" opacity="0.55"/>
+  <circle cx="300" cy="312" r="6" fill="#e8cc90" opacity="0.4"/>
+  <circle cx="332" cy="306" r="7" fill="#d4b880" opacity="0.5"/>
+  <circle cx="332" cy="306" r="4" fill="#e8cc90" opacity="0.35"/>
+  <circle cx="358" cy="314" r="9" fill="#d4b880" opacity="0.6"/>
+  <circle cx="358" cy="314" r="5.5" fill="#e8cc90" opacity="0.4"/>
+  <!-- Smaller bubbles -->
+  <circle cx="220" cy="322" r="4" fill="#c8a870" opacity="0.5"/>
+  <circle cx="255" cy="318" r="3" fill="#c8a870" opacity="0.45"/>
+  <circle cx="315" cy="320" r="3.5" fill="#c8a870" opacity="0.5"/>
+  <circle cx="345" cy="316" r="4" fill="#c8a870" opacity="0.45"/>
+  <circle cx="375" cy="322" r="3" fill="#c8a870" opacity="0.5"/>
+  <!-- Fermentation bubbles rising -->
+  <circle cx="230" cy="290" r="3" fill="#d4b880" opacity="0.3"/>
+  <circle cx="270" cy="275" r="2.5" fill="#d4b880" opacity="0.25"/>
+  <circle cx="310" cy="285" r="3.5" fill="#d4b880" opacity="0.3"/>
+  <circle cx="350" cy="270" r="2" fill="#d4b880" opacity="0.25"/>
+  <circle cx="380" cy="282" r="3" fill="#d4b880" opacity="0.28"/>
+  <!-- Madre texture layers -->
+  <path d="M185 350 Q240 342 300 346 Q360 342 415 350" stroke="#8a6030" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M185 370 Q240 362 300 366 Q360 362 415 370" stroke="#8a6030" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M185 390 Q240 382 300 386 Q360 382 415 390" stroke="#8a6030" stroke-width="1" fill="none" opacity="0.25"/>
+
+  <!-- Glass reflections -->
+  <rect x="178" y="160" width="244" height="230" rx="12" fill="url(#glass-jar)"/>
+  <!-- Left highlight -->
+  <rect x="182" y="168" width="18" height="210" rx="6" fill="#f0e6d0" opacity="0.06"/>
+  <!-- Right highlight -->
+  <rect x="400" y="168" width="14" height="210" rx="5" fill="#f0e6d0" opacity="0.04"/>
+  <!-- Top glass shine -->
+  <ellipse cx="255" cy="175" rx="35" ry="10" fill="#f0e6d0" opacity="0.07"/>
+
+  <!-- Jar label — handwritten style -->
+  <rect x="215" y="215" width="170" height="80" rx="4" fill="#f5efe1" opacity="0.92"/>
+  <rect x="218" y="218" width="164" height="74" rx="3" fill="none" stroke="#c9763a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Label text -->
+  <text x="300" y="244" font-family="Georgia, serif" font-size="22" fill="#1a0e08" text-anchor="middle" font-style="italic" letter-spacing="1">Olga</text>
+  <line x1="228" y1="252" x2="372" y2="252" stroke="#c9763a" stroke-width="0.8" opacity="0.5"/>
+  <text x="300" y="268" font-family="Arial, sans-serif" font-size="8" fill="#6a4020" text-anchor="middle" letter-spacing="2">MASSA MADRE</text>
+  <text x="300" y="282" font-family="Georgia, serif" font-size="9" fill="#a17a52" text-anchor="middle" font-style="italic">est. maio 2014</text>
+
+  <!-- Rubber band on jar -->
+  <rect x="178" y="295" width="244" height="6" rx="3" fill="#c9763a" opacity="0.4"/>
+
+  <!-- Flour dusting around jar -->
+  <ellipse cx="180" cy="465" rx="30" ry="8" fill="#f5efe1" opacity="0.1"/>
+  <ellipse cx="420" cy="468" rx="25" ry="7" fill="#f5efe1" opacity="0.08"/>
+  <ellipse cx="150" cy="470" rx="20" ry="6" fill="#f5efe1" opacity="0.07"/>
+
+  <!-- Small spoon beside jar -->
+  <path d="M440 380 Q445 420 442 460" stroke="#5a3820" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="441" cy="372" rx="10" ry="14" fill="#6a4828"/>
+  <ellipse cx="441" cy="370" rx="7" ry="10" fill="#8a6040" opacity="0.6"/>
+
+  <!-- Caption -->
+  <rect x="0" y="560" width="600" height="40" fill="rgba(8,4,2,0.88)"/>
+  <line x1="0" y1="560" x2="600" y2="560" stroke="#c9763a" stroke-width="1" opacity="0.5"/>
+  <text x="300" y="584" font-family="Georgia, serif" font-size="12" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">Madre Olga · viva desde maio de 2014</text>
+</svg>

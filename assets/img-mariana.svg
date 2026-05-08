@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <radialGradient id="bg" cx="60%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#1e1810"/>
+      <stop offset="100%" stop-color="#0a0804"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="45%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#d4a070"/>
+      <stop offset="100%" stop-color="#9a6840"/>
+    </radialGradient>
+    <radialGradient id="cold-light" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#c8d8e8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c8d8e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm-glow" cx="50%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#c9763a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jacket" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0e6d0"/>
+      <stop offset="100%" stop-color="#d8c8a8"/>
+    </linearGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <rect width="600" height="750" fill="url(#cold-light)"/>
+  <rect width="600" height="750" fill="url(#warm-glow)"/>
+
+  <!-- Cold kitchen atmosphere — 16°C indicator -->
+  <text x="40" y="35" font-family="monospace" font-size="11" fill="#c8d8e8" opacity="0.6" letter-spacing="1">16°C</text>
+  <text x="40" y="50" font-family="monospace" font-size="9" fill="#a17a52" opacity="0.5" letter-spacing="1">LAMINAÇÃO</text>
+
+  <!-- Marble/steel work surface at bottom -->
+  <rect x="0" y="640" width="600" height="110" fill="#1a1610"/>
+  <rect x="0" y="640" width="600" height="4" fill="#c9763a" opacity="0.3"/>
+  <!-- Marble texture lines -->
+  <path d="M0 660 Q150 655 300 662 Q450 668 600 660" stroke="#2a2018" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M0 680 Q200 675 400 682 Q500 685 600 678" stroke="#2a2018" stroke-width="0.8" fill="none" opacity="0.4"/>
+  <path d="M50 650 Q100 645 150 652" stroke="#3a2e20" stroke-width="0.8" fill="none" opacity="0.3"/>
+
+  <!-- Croissant dough on surface -->
+  <ellipse cx="300" cy="648" rx="160" ry="18" fill="#e8dcc4" opacity="0.15"/>
+  <!-- Dough sheet -->
+  <rect x="140" y="635" width="320" height="20" rx="4" fill="#f0e6d0" opacity="0.12"/>
+
+  <!-- Rolling pin -->
+  <rect x="120" y="630" width="360" height="22" rx="11" fill="#5a3a20"/>
+  <rect x="125" y="632" width="350" height="18" rx="9" fill="#6a4828"/>
+  <!-- Rolling pin handles -->
+  <rect x="108" y="628" width="20" height="26" rx="6" fill="#3a2010"/>
+  <rect x="472" y="628" width="20" height="26" rx="6" fill="#3a2010"/>
+  <!-- Rolling pin shine -->
+  <path d="M140 634 Q300 630 460 634" stroke="#8a6040" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Body shadow -->
+  <ellipse cx="300" cy="660" rx="170" ry="40" fill="#0a0804" opacity="0.5"/>
+
+  <!-- Legs -->
+  <rect x="240" y="580" width="50" height="100" rx="8" fill="#1a1610"/>
+  <rect x="310" y="580" width="50" height="100" rx="8" fill="#1a1610"/>
+
+  <!-- Chef jacket — white/cream, professional -->
+  <path d="M150 400 Q150 360 190 342 L300 322 L410 342 Q450 360 450 400 L460 630 Q460 650 440 650 L160 650 Q140 650 140 630 Z" fill="url(#jacket)"/>
+  <!-- Jacket lapels -->
+  <path d="M300 322 L270 380 L300 370 L330 380 Z" fill="#e8dcc4"/>
+  <!-- Double-breasted buttons -->
+  <circle cx="278" cy="420" r="5" fill="#c9763a" opacity="0.8"/>
+  <circle cx="278" cy="460" r="5" fill="#c9763a" opacity="0.8"/>
+  <circle cx="278" cy="500" r="5" fill="#c9763a" opacity="0.8"/>
+  <circle cx="322" cy="420" r="5" fill="#c9763a" opacity="0.8"/>
+  <circle cx="322" cy="460" r="5" fill="#c9763a" opacity="0.8"/>
+  <circle cx="322" cy="500" r="5" fill="#c9763a" opacity="0.8"/>
+  <!-- Jacket seams -->
+  <line x1="300" y1="370" x2="300" y2="645" stroke="#ddd0b8" stroke-width="1" opacity="0.4"/>
+  <path d="M150 400 L165 640" stroke="#ddd0b8" stroke-width="1" opacity="0.3"/>
+  <path d="M450 400 L435 640" stroke="#ddd0b8" stroke-width="1" opacity="0.3"/>
+  <!-- Jacket pocket -->
+  <rect x="340" y="390" width="70" height="45" rx="3" fill="#e8dcc4" stroke="#ddd0b8" stroke-width="1"/>
+  <!-- Pen in pocket -->
+  <rect x="368" y="388" width="4" height="20" rx="2" fill="#c9763a"/>
+
+  <!-- Arms reaching forward -->
+  <path d="M152 405 Q110 445 100 500 Q95 540 118 558" stroke="#d4a070" stroke-width="32" fill="none" stroke-linecap="round"/>
+  <path d="M448 405 Q490 445 500 500 Q505 540 482 558" stroke="#d4a070" stroke-width="32" fill="none" stroke-linecap="round"/>
+  <!-- Jacket sleeves over arms -->
+  <path d="M152 405 Q110 445 100 500 Q95 540 118 558" stroke="#e8dcc4" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M448 405 Q490 445 500 500 Q505 540 482 558" stroke="#e8dcc4" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Hands on rolling pin -->
+  <ellipse cx="115" cy="565" rx="28" ry="22" fill="#d4a070"/>
+  <ellipse cx="485" cy="565" rx="28" ry="22" fill="#d4a070"/>
+  <!-- Fingers -->
+  <g fill="#b8845a" opacity="0.7">
+    <ellipse cx="97" cy="560" rx="9" ry="6" transform="rotate(-25 97 560)"/>
+    <ellipse cx="105" cy="552" rx="9" ry="6" transform="rotate(-40 105 552)"/>
+    <ellipse cx="127" cy="550" rx="9" ry="6" transform="rotate(10 127 550)"/>
+    <ellipse cx="135" cy="558" rx="9" ry="6" transform="rotate(28 135 558)"/>
+    <ellipse cx="467" cy="558" rx="9" ry="6" transform="rotate(25 467 558)"/>
+    <ellipse cx="475" cy="550" rx="9" ry="6" transform="rotate(40 475 550)"/>
+    <ellipse cx="497" cy="552" rx="9" ry="6" transform="rotate(-10 497 552)"/>
+    <ellipse cx="505" cy="560" rx="9" ry="6" transform="rotate(-28 505 560)"/>
+  </g>
+
+  <!-- Neck -->
+  <path d="M268 360 Q268 330 300 322 Q332 330 332 360 L332 382 Q300 392 268 382 Z" fill="url(#skin)"/>
+
+  <!-- Head -->
+  <ellipse cx="300" cy="268" rx="88" ry="96" fill="url(#skin)"/>
+  <!-- Cold light on face -->
+  <ellipse cx="255" cy="248" rx="50" ry="40" fill="#c8d8e8" opacity="0.06"/>
+  <!-- Shadow side -->
+  <ellipse cx="348" cy="268" rx="44" ry="86" fill="#9a6840" opacity="0.2"/>
+
+  <!-- Hair — black, sleek, pulled back -->
+  <ellipse cx="300" cy="182" rx="88" ry="46" fill="#0e0808"/>
+  <path d="M212 240 Q208 205 215 178 Q238 152 300 148 Q362 152 385 178 Q392 205 388 240" fill="#0e0808"/>
+  <!-- Hair shine -->
+  <path d="M240 168 Q270 158 300 160" stroke="#2a1818" stroke-width="2.5" fill="none" opacity="0.6"/>
+  <path d="M300 160 Q330 158 360 168" stroke="#2a1818" stroke-width="2" fill="none" opacity="0.4"/>
+  <!-- Low bun / ponytail -->
+  <ellipse cx="300" cy="155" rx="32" ry="22" fill="#1a0e0e"/>
+  <ellipse cx="300" cy="150" rx="24" ry="16" fill="#0e0808"/>
+
+  <!-- Ears -->
+  <ellipse cx="212" cy="272" rx="14" ry="18" fill="#c8906a"/>
+  <ellipse cx="388" cy="272" rx="14" ry="18" fill="#c8906a"/>
+  <ellipse cx="212" cy="272" rx="7" ry="10" fill="#a87050" opacity="0.4"/>
+  <!-- Pearl earring -->
+  <circle cx="212" cy="284" r="5" fill="#f0e6d0"/>
+  <circle cx="212" cy="284" r="3" fill="#fff" opacity="0.8"/>
+
+  <!-- Eyes — almond shaped, focused precision -->
+  <ellipse cx="268" cy="268" rx="17" ry="12" fill="#1a0e08"/>
+  <ellipse cx="332" cy="268" rx="17" ry="12" fill="#1a0e08"/>
+  <!-- Iris — dark brown -->
+  <ellipse cx="268" cy="268" rx="10" ry="10" fill="#2a1808"/>
+  <ellipse cx="332" cy="268" rx="10" ry="10" fill="#2a1808"/>
+  <ellipse cx="268" cy="268" rx="6" ry="6" fill="#0a0604"/>
+  <ellipse cx="332" cy="268" rx="6" ry="6" fill="#0a0604"/>
+  <!-- Eye shine -->
+  <ellipse cx="272" cy="264" rx="3.5" ry="3.5" fill="#fff" opacity="0.85"/>
+  <ellipse cx="336" cy="264" rx="3.5" ry="3.5" fill="#fff" opacity="0.85"/>
+  <ellipse cx="264" cy="271" rx="1.5" ry="1.5" fill="#fff" opacity="0.35"/>
+  <!-- Eyeliner suggestion -->
+  <path d="M250 260 Q268 254 286 258" stroke="#0e0808" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M314 258 Q332 254 350 260" stroke="#0e0808" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M250 260 Q246 264 248 268" stroke="#0e0808" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M350 260 Q354 264 352 268" stroke="#0e0808" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Eyebrows — elegant, defined -->
+  <path d="M250 252 Q268 243 286 248" stroke="#1a0e08" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M314 248 Q332 243 350 252" stroke="#1a0e08" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose — refined -->
+  <path d="M294 280 Q287 296 291 304 Q300 308 309 304 Q313 296 306 280" fill="#9a6840" opacity="0.25"/>
+  <ellipse cx="291" cy="303" rx="5" ry="3.5" fill="#7a5030" opacity="0.3"/>
+  <ellipse cx="309" cy="303" rx="5" ry="3.5" fill="#7a5030" opacity="0.3"/>
+
+  <!-- Lips — precise, focused expression -->
+  <path d="M280 322 Q300 330 320 322" stroke="#8a4a30" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M283 322 Q300 326 317 322 Q308 324 300 325 Q292 324 283 322 Z" fill="#a05a3a" opacity="0.55"/>
+  <path d="M286 322 Q293 317 300 318 Q307 317 314 322" stroke="#8a4a30" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <!-- Cheek blush — subtle -->
+  <ellipse cx="242" cy="292" rx="20" ry="12" fill="#c9763a" opacity="0.08"/>
+  <ellipse cx="358" cy="292" rx="20" ry="12" fill="#c9763a" opacity="0.08"/>
+
+  <!-- Chef hat — tall, pristine white -->
+  <rect x="225" y="178" width="150" height="20" rx="5" fill="#f0e6d0"/>
+  <rect x="225" y="178" width="150" height="20" rx="5" fill="none" stroke="#e0d4bc" stroke-width="1"/>
+  <ellipse cx="300" cy="130" rx="68" ry="58" fill="#f5efe1"/>
+  <ellipse cx="300" cy="178" rx="75" ry="13" fill="#ede0c8"/>
+  <!-- Hat folds -->
+  <path d="M258 148 Q263 122 268 148" stroke="#e0d4bc" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M288 140 Q293 114 298 140" stroke="#e0d4bc" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M318 140 Q323 114 328 140" stroke="#e0d4bc" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M338 148 Q343 122 348 148" stroke="#e0d4bc" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <!-- Hat shine -->
+  <ellipse cx="272" cy="128" rx="20" ry="12" fill="#fff" opacity="0.07"/>
+
+  <!-- Le Cordon Bleu badge on jacket -->
+  <rect x="155" y="395" width="68" height="38" rx="4" fill="#1a1208" stroke="#c9763a" stroke-width="1" opacity="0.8"/>
+  <text x="189" y="410" font-family="Georgia, serif" font-size="7" fill="#c9763a" text-anchor="middle" letter-spacing="0.5" font-style="italic">Le Cordon</text>
+  <text x="189" y="422" font-family="Georgia, serif" font-size="7" fill="#c9763a" text-anchor="middle" letter-spacing="0.5" font-style="italic">Bleu · Paris</text>
+
+  <!-- Bottom name bar -->
+  <rect x="0" y="695" width="600" height="55" fill="rgba(8,6,2,0.92)"/>
+  <line x1="0" y1="695" x2="600" y2="695" stroke="#c9763a" stroke-width="1.5" opacity="0.6"/>
+  <text x="300" y="720" font-family="Georgia, serif" font-size="15" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">Mariana Okamoto</text>
+  <text x="300" y="738" font-family="Arial, sans-serif" font-size="9" fill="#a17a52" text-anchor="middle" letter-spacing="2.5">FOLHADOS &amp; VIENNOISERIE</text>
+</svg>

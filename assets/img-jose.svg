@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#221808"/>
+      <stop offset="100%" stop-color="#0a0704"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="45%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#a06838"/>
+      <stop offset="100%" stop-color="#6a3e18"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#c9763a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="apron" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8dcc4"/>
+      <stop offset="100%" stop-color="#c8b898"/>
+    </linearGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <rect width="600" height="750" fill="url(#warm)"/>
+
+  <!-- Bakery counter / balcão -->
+  <rect x="0" y="620" width="600" height="130" fill="#1a1208"/>
+  <rect x="0" y="620" width="600" height="5" fill="#c9763a" opacity="0.5"/>
+  <!-- Counter wood grain -->
+  <path d="M0 635 Q200 630 400 637 Q500 640 600 634" stroke="#2a1a08" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M0 650 Q150 645 300 652 Q450 658 600 648" stroke="#2a1a08" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M0 665 Q250 660 500 667 Q550 669 600 664" stroke="#2a1a08" stroke-width="0.8" fill="none" opacity="0.3"/>
+
+  <!-- Bread on counter -->
+  <ellipse cx="480" cy="622" rx="80" ry="18" fill="#8b4a1a" opacity="0.6"/>
+  <ellipse cx="480" cy="616" rx="75" ry="14" fill="#c9763a" opacity="0.7"/>
+  <ellipse cx="480" cy="611" rx="68" ry="10" fill="#d4843f" opacity="0.8"/>
+  <path d="M430 612 Q455 606 480 608 Q505 606 530 612" stroke="#8b4a1a" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <!-- Small bread rolls on counter -->
+  <ellipse cx="120" cy="624" rx="35" ry="12" fill="#c9763a" opacity="0.6"/>
+  <ellipse cx="120" cy="619" rx="30" ry="9" fill="#d4843f" opacity="0.7"/>
+  <ellipse cx="175" cy="626" rx="28" ry="10" fill="#c9763a" opacity="0.5"/>
+  <ellipse cx="175" cy="622" rx="24" ry="7" fill="#d4843f" opacity="0.6"/>
+
+  <!-- Body shadow -->
+  <ellipse cx="300" cy="650" rx="175" ry="45" fill="#0a0704" opacity="0.5"/>
+
+  <!-- Legs -->
+  <rect x="238" y="580" width="52" height="80" rx="8" fill="#1a1208"/>
+  <rect x="310" y="580" width="52" height="80" rx="8" fill="#1a1208"/>
+
+  <!-- Torso — dark shirt under apron -->
+  <path d="M155 405 Q155 365 195 347 L300 327 L405 347 Q445 365 445 405 L455 635 Q455 655 435 655 L165 655 Q145 655 145 635 Z" fill="#1e1510"/>
+
+  <!-- Apron -->
+  <path d="M205 365 L395 365 L415 635 L185 635 Z" fill="url(#apron)" opacity="0.92"/>
+  <!-- Apron bib -->
+  <path d="M235 365 L365 365 L375 495 L225 495 Z" fill="#f0e6d0"/>
+  <!-- Apron strings -->
+  <path d="M235 370 Q195 355 180 335" stroke="#e0d4bc" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M365 370 Q405 355 420 335" stroke="#e0d4bc" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Apron pocket -->
+  <rect x="245" y="520" width="110" height="72" rx="5" fill="#e0d4bc" stroke="#c9763a" stroke-width="1.2" opacity="0.7"/>
+  <!-- Notepad in pocket -->
+  <rect x="255" y="524" width="45" height="55" rx="2" fill="#f5efe1" opacity="0.8"/>
+  <line x1="260" y1="534" x2="295" y2="534" stroke="#c9763a" stroke-width="1" opacity="0.5"/>
+  <line x1="260" y1="542" x2="295" y2="542" stroke="#c9763a" stroke-width="1" opacity="0.4"/>
+  <line x1="260" y1="550" x2="290" y2="550" stroke="#c9763a" stroke-width="1" opacity="0.3"/>
+  <!-- Pen -->
+  <rect x="308" y="522" width="5" height="48" rx="2" fill="#c9763a" opacity="0.8"/>
+  <!-- Apron crease -->
+  <line x1="270" y1="500" x2="265" y2="628" stroke="#d8c8a8" stroke-width="1" opacity="0.4"/>
+  <line x1="300" y1="498" x2="300" y2="630" stroke="#d8c8a8" stroke-width="1" opacity="0.3"/>
+  <line x1="330" y1="500" x2="335" y2="628" stroke="#d8c8a8" stroke-width="1" opacity="0.4"/>
+
+  <!-- Arms — welcoming, open gesture -->
+  <path d="M158 410 Q115 445 105 495 Q100 530 122 548" stroke="#a06838" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <path d="M442 410 Q485 445 495 495 Q500 530 478 548" stroke="#a06838" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <!-- Apron sleeves -->
+  <path d="M158 410 Q115 445 105 495 Q100 530 122 548" stroke="#e8dcc4" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M442 410 Q485 445 495 495 Q500 530 478 548" stroke="#e8dcc4" stroke-width="28" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Hands — open, welcoming -->
+  <ellipse cx="120" cy="556" rx="28" ry="22" fill="#a06838"/>
+  <ellipse cx="480" cy="556" rx="28" ry="22" fill="#a06838"/>
+  <!-- Fingers spread open (welcoming gesture) -->
+  <g fill="#8a5828" opacity="0.75">
+    <ellipse cx="100" cy="545" rx="9" ry="6" transform="rotate(-40 100 545)"/>
+    <ellipse cx="108" cy="537" rx="9" ry="6" transform="rotate(-55 108 537)"/>
+    <ellipse cx="130" cy="538" rx="9" ry="6" transform="rotate(5 130 538)"/>
+    <ellipse cx="140" cy="548" rx="9" ry="6" transform="rotate(22 140 548)"/>
+    <ellipse cx="460" cy="548" rx="9" ry="6" transform="rotate(40 460 548)"/>
+    <ellipse cx="468" cy="537" rx="9" ry="6" transform="rotate(55 468 537)"/>
+    <ellipse cx="492" cy="538" rx="9" ry="6" transform="rotate(-5 492 538)"/>
+    <ellipse cx="502" cy="548" rx="9" ry="6" transform="rotate(-22 502 548)"/>
+  </g>
+
+  <!-- Neck -->
+  <path d="M268 365 Q268 335 300 327 Q332 335 332 365 L332 387 Q300 397 268 387 Z" fill="url(#skin)"/>
+
+  <!-- Head — broader, warm face -->
+  <ellipse cx="300" cy="272" rx="95" ry="100" fill="url(#skin)"/>
+  <!-- Warm light on face -->
+  <ellipse cx="260" cy="252" rx="55" ry="45" fill="#c9763a" opacity="0.07"/>
+  <!-- Shadow side -->
+  <ellipse cx="352" cy="272" rx="48" ry="90" fill="#6a3e18" opacity="0.2"/>
+
+  <!-- Short natural hair -->
+  <ellipse cx="300" cy="182" rx="95" ry="50" fill="#1a0e08"/>
+  <path d="M205 248 Q202 210 210 182 Q234 155 300 150 Q366 155 390 182 Q398 210 395 248" fill="#1a0e08"/>
+  <!-- Hair texture -->
+  <path d="M222 188 Q245 178 268 182" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M275 175 Q300 168 325 175" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M332 182 Q355 178 378 188" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.5"/>
+  <!-- Slight grey at temples -->
+  <ellipse cx="218" cy="225" rx="15" ry="20" fill="#3a2818" opacity="0.6"/>
+  <ellipse cx="382" cy="225" rx="15" ry="20" fill="#3a2818" opacity="0.6"/>
+
+  <!-- Ears -->
+  <ellipse cx="205" cy="278" rx="15" ry="20" fill="#9a6030"/>
+  <ellipse cx="395" cy="278" rx="15" ry="20" fill="#9a6030"/>
+  <ellipse cx="205" cy="278" rx="8" ry="11" fill="#7a4820" opacity="0.4"/>
+
+  <!-- Eyes — warm, smiling -->
+  <ellipse cx="268" cy="272" rx="18" ry="14" fill="#1a0e08"/>
+  <ellipse cx="332" cy="272" rx="18" ry="14" fill="#1a0e08"/>
+  <!-- Iris — warm brown -->
+  <ellipse cx="268" cy="272" rx="11" ry="11" fill="#4a2e10"/>
+  <ellipse cx="332" cy="272" rx="11" ry="11" fill="#4a2e10"/>
+  <ellipse cx="268" cy="272" rx="6" ry="6" fill="#0e0804"/>
+  <ellipse cx="332" cy="272" rx="6" ry="6" fill="#0e0804"/>
+  <!-- Eye shine -->
+  <ellipse cx="272" cy="268" rx="4" ry="4" fill="#fff" opacity="0.8"/>
+  <ellipse cx="336" cy="268" rx="4" ry="4" fill="#fff" opacity="0.8"/>
+  <!-- Smile crinkles at eyes -->
+  <path d="M250 262 Q258 256 268 260" stroke="#1a0e08" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M332 260 Q342 256 350 262" stroke="#1a0e08" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M248 280 Q252 286 258 284" stroke="#6a3e18" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M342 284 Q348 286 352 280" stroke="#6a3e18" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Eyebrows — friendly, raised slightly -->
+  <path d="M250 256 Q268 248 286 253" stroke="#2a1808" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M314 253 Q332 248 350 256" stroke="#2a1808" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose — broad, warm -->
+  <path d="M292 286 Q284 304 289 313 Q300 318 311 313 Q316 304 308 286" fill="#7a4820" opacity="0.28"/>
+  <ellipse cx="288" cy="312" rx="7" ry="4.5" fill="#5a3010" opacity="0.3"/>
+  <ellipse cx="312" cy="312" rx="7" ry="4.5" fill="#5a3010" opacity="0.3"/>
+
+  <!-- Big warm smile -->
+  <path d="M272 338 Q300 358 328 338" stroke="#6a3010" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M272 338 Q300 352 328 338 Q314 348 300 350 Q286 348 272 338 Z" fill="#8a4828" opacity="0.6"/>
+  <!-- Teeth suggestion -->
+  <path d="M278 342 Q300 352 322 342 Q310 346 300 347 Q290 346 278 342 Z" fill="#f5efe1" opacity="0.5"/>
+  <!-- Dimples -->
+  <ellipse cx="258" cy="342" rx="6" ry="4" fill="#6a3e18" opacity="0.2"/>
+  <ellipse cx="342" cy="342" rx="6" ry="4" fill="#6a3e18" opacity="0.2"/>
+
+  <!-- Cheek blush — warm, friendly -->
+  <ellipse cx="238" cy="308" rx="26" ry="16" fill="#c9763a" opacity="0.14"/>
+  <ellipse cx="362" cy="308" rx="26" ry="16" fill="#c9763a" opacity="0.14"/>
+
+  <!-- Cap — baker's cap, casual -->
+  <ellipse cx="300" cy="185" rx="95" ry="22" fill="#2a1f17"/>
+  <ellipse cx="300" cy="178" rx="88" ry="40" fill="#2a1f17"/>
+  <ellipse cx="300" cy="162" rx="80" ry="32" fill="#3a2a1a"/>
+  <!-- Cap brim -->
+  <ellipse cx="300" cy="185" rx="100" ry="14" fill="#1a1208"/>
+  <ellipse cx="300" cy="183" rx="98" ry="10" fill="#2a1a10"/>
+  <!-- Cap button top -->
+  <circle cx="300" cy="148" r="6" fill="#c9763a" opacity="0.7"/>
+  <!-- Cap texture -->
+  <path d="M240 168 Q270 160 300 162 Q330 160 360 168" stroke="#4a3020" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Flour on apron and hands -->
+  <ellipse cx="255" cy="415" rx="20" ry="10" fill="#f5efe1" opacity="0.12"/>
+  <ellipse cx="345" cy="440" rx="16" ry="8" fill="#f5efe1" opacity="0.1"/>
+  <ellipse cx="300" cy="470" rx="22" ry="9" fill="#f5efe1" opacity="0.09"/>
+
+  <!-- Bottom name bar -->
+  <rect x="0" y="695" width="600" height="55" fill="rgba(8,5,2,0.92)"/>
+  <line x1="0" y1="695" x2="600" y2="695" stroke="#c9763a" stroke-width="1.5" opacity="0.6"/>
+  <text x="300" y="720" font-family="Georgia, serif" font-size="15" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">José Carlos &amp; equipe</text>
+  <text x="300" y="738" font-family="Arial, sans-serif" font-size="9" fill="#a17a52" text-anchor="middle" letter-spacing="2.5">MODELAGEM &amp; SALÃO</text>
+</svg>

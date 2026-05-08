@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="bg" cx="40%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#1e0e04"/>
+      <stop offset="100%" stop-color="#080402"/>
+    </radialGradient>
+    <radialGradient id="fire1" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#ff6a00" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#e8763a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#c9763a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fire2" cx="50%" cy="100%" r="40%">
+      <stop offset="0%" stop-color="#ffaa00" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember-glow" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#ff4400" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ff4400" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="blur-med"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="glow-fire">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep dark background -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#fire1)"/>
+  <rect width="800" height="500" fill="url(#fire2)"/>
+  <rect width="800" height="500" fill="url(#ember-glow)"/>
+
+  <!-- Oven arch structure -->
+  <path d="M150 500 L150 280 Q150 120 400 100 Q650 120 650 280 L650 500 Z" fill="#1a0e06"/>
+  <path d="M170 500 L170 285 Q170 135 400 118 Q630 135 630 285 L630 500 Z" fill="#120a04"/>
+
+  <!-- Oven interior glow -->
+  <ellipse cx="400" cy="400" rx="220" ry="180" fill="#ff6a00" opacity="0.25" filter="url(#blur-heavy)"/>
+  <ellipse cx="400" cy="450" rx="180" ry="120" fill="#ffaa00" opacity="0.2" filter="url(#blur-heavy)"/>
+  <ellipse cx="400" cy="480" rx="140" ry="80" fill="#ff4400" opacity="0.3" filter="url(#blur-med)"/>
+
+  <!-- Oven floor — glowing embers -->
+  <rect x="170" y="420" width="460" height="80" fill="#1a0804"/>
+  <rect x="170" y="420" width="460" height="5" fill="#ff6a00" opacity="0.4"/>
+  <!-- Ember coals -->
+  <ellipse cx="220" cy="445" rx="18" ry="8" fill="#ff4400" opacity="0.7"/>
+  <ellipse cx="220" cy="445" rx="12" ry="5" fill="#ffaa00" opacity="0.8"/>
+  <ellipse cx="280" cy="452" rx="22" ry="9" fill="#ff4400" opacity="0.6"/>
+  <ellipse cx="280" cy="452" rx="14" ry="6" fill="#ff8800" opacity="0.7"/>
+  <ellipse cx="350" cy="440" rx="25" ry="10" fill="#ff6a00" opacity="0.65"/>
+  <ellipse cx="350" cy="440" rx="16" ry="6" fill="#ffcc00" opacity="0.6"/>
+  <ellipse cx="420" cy="455" rx="20" ry="8" fill="#ff4400" opacity="0.7"/>
+  <ellipse cx="420" cy="455" rx="13" ry="5" fill="#ffaa00" opacity="0.75"/>
+  <ellipse cx="490" cy="443" rx="24" ry="9" fill="#ff6a00" opacity="0.6"/>
+  <ellipse cx="490" cy="443" rx="15" ry="6" fill="#ff8800" opacity="0.65"/>
+  <ellipse cx="555" cy="450" rx="19" ry="8" fill="#ff4400" opacity="0.7"/>
+  <ellipse cx="555" cy="450" rx="12" ry="5" fill="#ffcc00" opacity="0.7"/>
+
+  <!-- Flames -->
+  <!-- Flame cluster 1 -->
+  <path d="M210 420 Q200 390 215 365 Q225 340 218 310 Q235 345 230 375 Q240 350 248 320 Q252 360 242 390 Q250 370 260 345 Q258 380 248 405 Q235 418 210 420 Z" fill="#ff6a00" opacity="0.85" filter="url(#blur-soft)"/>
+  <path d="M218 420 Q210 395 222 372 Q230 352 225 328 Q238 358 234 382 Q242 362 248 338 Q250 368 242 392 Q238 415 218 420 Z" fill="#ffaa00" opacity="0.7"/>
+  <path d="M228 420 Q222 400 230 382 Q236 365 232 345 Q242 368 238 388 Q244 372 248 355 Q248 378 242 398 Q238 415 228 420 Z" fill="#ffdd00" opacity="0.5"/>
+
+  <!-- Flame cluster 2 -->
+  <path d="M340 420 Q328 385 342 355 Q352 325 344 292 Q362 332 356 365 Q368 338 378 305 Q382 348 370 378 Q380 355 392 328 Q388 368 376 398 Q362 418 340 420 Z" fill="#ff6a00" opacity="0.85" filter="url(#blur-soft)"/>
+  <path d="M350 420 Q340 390 352 362 Q362 338 356 312 Q370 345 365 372 Q375 350 382 322 Q384 358 374 385 Q368 412 350 420 Z" fill="#ffaa00" opacity="0.7"/>
+  <path d="M360 420 Q353 398 362 378 Q370 358 365 336 Q376 362 372 384 Q380 365 385 346 Q384 372 376 395 Q370 415 360 420 Z" fill="#ffdd00" opacity="0.5"/>
+
+  <!-- Flame cluster 3 -->
+  <path d="M480 420 Q468 382 484 348 Q496 315 486 278 Q506 322 498 358 Q512 328 524 292 Q528 340 514 372 Q526 346 540 316 Q534 360 520 392 Q504 418 480 420 Z" fill="#ff6a00" opacity="0.85" filter="url(#blur-soft)"/>
+  <path d="M492 420 Q480 388 494 358 Q506 330 498 300 Q514 338 508 368 Q520 342 530 312 Q532 352 520 382 Q512 412 492 420 Z" fill="#ffaa00" opacity="0.7"/>
+  <path d="M504 420 Q496 396 506 374 Q516 352 510 328 Q522 356 518 378 Q528 358 534 338 Q532 366 522 390 Q514 415 504 420 Z" fill="#ffdd00" opacity="0.5"/>
+
+  <!-- Bread loaves in oven -->
+  <!-- Loaf 1 -->
+  <ellipse cx="260" cy="418" rx="70" ry="22" fill="#5a2a08" opacity="0.5"/>
+  <ellipse cx="260" cy="410" rx="65" ry="18" fill="#8b4a1a"/>
+  <ellipse cx="260" cy="403" rx="58" ry="14" fill="#c9763a"/>
+  <path d="M210 404 Q235 396 260 398 Q285 396 310 404" stroke="#8b4a1a" stroke-width="2" fill="none" opacity="0.6"/>
+  <ellipse cx="240" cy="399" rx="18" ry="6" fill="#e8943a" opacity="0.35"/>
+
+  <!-- Loaf 2 -->
+  <ellipse cx="400" cy="415" rx="75" ry="24" fill="#5a2a08" opacity="0.5"/>
+  <ellipse cx="400" cy="406" rx="70" ry="19" fill="#8b4a1a"/>
+  <ellipse cx="400" cy="398" rx="62" ry="15" fill="#c9763a"/>
+  <path d="M348 399 Q374 390 400 392 Q426 390 452 399" stroke="#8b4a1a" stroke-width="2" fill="none" opacity="0.6"/>
+  <ellipse cx="378" cy="394" rx="20" ry="7" fill="#e8943a" opacity="0.35"/>
+
+  <!-- Loaf 3 -->
+  <ellipse cx="540" cy="418" rx="68" ry="22" fill="#5a2a08" opacity="0.5"/>
+  <ellipse cx="540" cy="410" rx="63" ry="18" fill="#8b4a1a"/>
+  <ellipse cx="540" cy="403" rx="56" ry="14" fill="#c9763a"/>
+  <path d="M492 404 Q516 396 540 398 Q564 396 588 404" stroke="#8b4a1a" stroke-width="2" fill="none" opacity="0.6"/>
+  <ellipse cx="520" cy="399" rx="17" ry="6" fill="#e8943a" opacity="0.35"/>
+
+  <!-- Oven arch stone texture -->
+  <path d="M150 500 L150 280 Q150 120 400 100 Q650 120 650 280 L650 500" fill="none" stroke="#2a1808" stroke-width="3" opacity="0.8"/>
+  <!-- Stone blocks -->
+  <path d="M155 350 Q180 345 200 350" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M155 300 Q175 295 195 300" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M645 350 Q620 345 600 350" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M645 300 Q625 295 605 300" stroke="#2a1808" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Smoke wisps at top -->
+  <path d="M350 105 Q340 80 348 55 Q355 30 348 5" stroke="#3a2818" stroke-width="3" fill="none" opacity="0.3" stroke-linecap="round"/>
+  <path d="M400 100 Q390 72 398 45 Q405 18 398 -5" stroke="#3a2818" stroke-width="3" fill="none" opacity="0.25" stroke-linecap="round"/>
+  <path d="M450 105 Q460 78 452 52 Q445 26 452 0" stroke="#3a2818" stroke-width="3" fill="none" opacity="0.3" stroke-linecap="round"/>
+
+  <!-- Time stamp -->
+  <rect x="20" y="18" width="90" height="28" rx="4" fill="rgba(0,0,0,0.6)"/>
+  <circle cx="32" cy="32" r="4" fill="#c9763a" opacity="0.9"/>
+  <circle cx="32" cy="32" r="6" fill="none" stroke="#c9763a" stroke-width="1" opacity="0.5"/>
+  <text x="44" y="37" font-family="monospace" font-size="12" fill="#f5efe1" opacity="0.9" letter-spacing="1">04:17</text>
+
+  <!-- Caption -->
+  <rect x="0" y="460" width="800" height="40" fill="rgba(8,4,2,0.85)"/>
+  <text x="400" y="484" font-family="Georgia, serif" font-size="12" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">Forno aceso · 04h17</text>
+</svg>

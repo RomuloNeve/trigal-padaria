@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trigal — Padaria Artesanal</title>
+<meta name="description" content="Padaria de fermentação natural em Vila Madalena, São Paulo. Pães artesanais, forno a lenha, massa madre desde 2014." />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="stylesheet" href="assets/sections.css" />
+<link rel="stylesheet" href="assets/enhancements.css" />
+<link rel="stylesheet" href="assets/premium.css" />
+<script src="assets/gsap.js" defer></script>
+<script src="assets/ScrollTrigger.js" defer></script>
+<script src="assets/image-slot.js" defer></script>
+</head>
+<body>
+
+<!-- Page loader -->
+<div class="page-loader" id="page-loader" aria-hidden="true">
+  <div class="page-loader__brand">Trigal<span>.</span></div>
+  <div class="page-loader__bar">
+    <div class="page-loader__progress" id="loader-progress"></div>
+  </div>
+  <div class="page-loader__label">Acendendo o forno…</div>
+</div>
+
+<!-- Skip to content (acessibilidade) -->
+<a href="#hero" class="skip-link">Pular para o conteúdo</a>
+
+<!-- Cursor customizado -->
+<div class="cursor" aria-hidden="true">
+  <div class="cursor__dot"></div>
+  <div class="cursor__ring"></div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav" role="banner">
+  <a href="#hero" class="nav__brand" aria-label="Trigal — página inicial">
+    <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+      <path d="M16 3 L20 11 L29 12 L22.5 18 L24 27 L16 22.5 L8 27 L9.5 18 L3 12 L12 11 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <circle cx="16" cy="16" r="2" fill="currentColor"/>
+    </svg>
+    <span>Trigal</span>
+    <em>est. 2014</em>
+  </a>
+  <nav class="nav__links" aria-label="Navegação principal">
+    <a href="sobre.html">Sobre</a>
+    <a href="filosofia.html">Filosofia</a>
+    <a href="cardapio.html">Cardápio</a>
+    <a href="escola.html">Escola</a>
+    <a href="imprensa.html">Imprensa</a>
+    <a href="visite.html">Visite</a>
+  </nav>
+  <div class="nav__right">
+    <a href="#encomendas" class="nav__cta">
+      Encomendas <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <button class="nav__burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Menu de navegação">
+  <button class="mobile-menu__close" aria-label="Fechar menu">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/>
+    </svg>
+  </button>
+  <nav aria-label="Menu mobile">
+    <a href="#metodo" class="mm__link">Método</a>
+    <a href="#cardapio" class="mm__link">Cardápio</a>
+    <a href="#padeiros" class="mm__link">Padeiros</a>
+    <a href="#historia" class="mm__link">A Casa</a>
+    <a href="#galeria" class="mm__link">Galeria</a>
+    <a href="#visite" class="mm__link">Visite</a>
+    <a href="#encomendas" class="mm__link mm__link--cta">Encomendas →</a>
+  </nav>
+  <div class="mm__footer">
+    <span>Vila Madalena · São Paulo</span>
+    <span>06h – 19h · Ter a Dom</span>
+  </div>
+</div>
+<div class="mobile-menu__overlay" aria-hidden="true"></div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero" data-screen-label="01 Hero" aria-label="Trigal Padaria Artesanal">
+  <div class="hero__video-wrap">
+    <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+    <video class="hero__video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="assets/hero-paes.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__vignette" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__top">
+      <div class="hero__meta">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Forno aceso desde <span class="forno-time" aria-live="polite">04h17</span></span>
+      </div>
+      <div class="hero__meta hero__meta--right">
+        <span class="hero__award" aria-label="Michelin Bib Gourmand 2025">
+          <svg viewBox="0 0 20 20" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M10 2l2.4 4.8 5.3.8-3.8 3.7.9 5.2L10 14l-4.8 2.5.9-5.2L2.3 7.6l5.3-.8z"/></svg>
+          Michelin Bib Gourmand 2025
+        </span>
+        <span>Vila Madalena · São Paulo</span>
+      </div>
+    </div>
+
+    <h1 class="hero__title display-xl">
+      <span class="hero__line"><span>Pão</span></span>
+      <span class="hero__line"><span class="italic-serif">é tempo,</span></span>
+      <span class="hero__line"><span>fogo &amp; mãos.</span></span>
+    </h1>
+
+    <div class="hero__bottom">
+      <p class="hero__lede">
+        Fermentação natural conduzida em três dias.<br/>
+        Trigos vivos moídos a pedra. Forno a lenha.
+      </p>
+      <a href="#metodo" class="hero__scroll" aria-label="Role para conhecer o método">
+        <span>Role para conhecer</span>
+        <svg viewBox="0 0 14 40" width="14" height="40" aria-hidden="true">
+          <line x1="7" y1="0" x2="7" y2="32" stroke="currentColor" stroke-width="1"/>
+          <polyline points="2,28 7,34 12,28" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span class="marquee__item">Fermentação natural</span>
+    <span class="marquee__item">Trigos vivos</span>
+    <span class="marquee__item">Forno a lenha</span>
+    <span class="marquee__item">Massa madre</span>
+    <span class="marquee__item">Moagem a pedra</span>
+    <span class="marquee__item">Fermentação natural</span>
+    <span class="marquee__item">Trigos vivos</span>
+    <span class="marquee__item">Forno a lenha</span>
+    <span class="marquee__item">Massa madre</span>
+    <span class="marquee__item">Moagem a pedra</span>
+  </div>
+</div>
+
+<!-- ===== MANIFESTO ===== -->
+<section class="section manifesto" id="manifesto" data-screen-label="02 Manifesto">
+  <div class="container">
+    <div class="manifesto__eyebrow eyebrow"><span class="num">01</span> Manifesto</div>
+    <p class="manifesto__text display-md" aria-label="Acreditamos que o pão verdadeiro não se apressa. Que farinha, água, sal e tempo bastam — e que a crosta guarda a história de cada manhã.">
+      <span class="word">Acreditamos</span> <span class="word">que</span> <span class="word">o</span>
+      <span class="word">pão</span> <span class="word italic-serif">verdadeiro</span>
+      <span class="word">não</span> <span class="word">se</span> <span class="word">apressa.</span>
+      <span class="word">Que</span> <span class="word">farinha,</span> <span class="word">água,</span>
+      <span class="word">sal</span> <span class="word">e</span> <span class="word">tempo</span>
+      <span class="word">bastam</span> <span class="word">—</span> <span class="word">e</span>
+      <span class="word">que</span> <span class="word">a</span> <span class="word">crosta</span>
+      <span class="word italic-serif">guarda</span> <span class="word">a</span>
+      <span class="word">história</span> <span class="word">de</span> <span class="word">cada</span>
+      <span class="word">manhã.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ===== NÚMEROS ===== -->
+<div class="stats-strip" aria-label="Trigal em números">
+  <div class="stats-strip__inner">
+    <div class="stat">
+      <span class="stat__num">600</span>
+      <span class="stat__unit">pães</span>
+      <span class="stat__label">por dia</span>
+    </div>
+    <div class="stat__divider" aria-hidden="true"></div>
+    <div class="stat">
+      <span class="stat__num">11</span>
+      <span class="stat__unit">anos</span>
+      <span class="stat__label">de forno aceso</span>
+    </div>
+    <div class="stat__divider" aria-hidden="true"></div>
+    <div class="stat">
+      <span class="stat__num">4</span>
+      <span class="stat__unit">padeiros</span>
+      <span class="stat__label">de ofício</span>
+    </div>
+    <div class="stat__divider" aria-hidden="true"></div>
+    <div class="stat">
+      <span class="stat__num">1</span>
+      <span class="stat__unit">madre</span>
+      <span class="stat__label">viva desde 2014</span>
+    </div>
+    <div class="stat__divider" aria-hidden="true"></div>
+    <div class="stat">
+      <span class="stat__num">72h</span>
+      <span class="stat__unit">de processo</span>
+      <span class="stat__label">do início ao forno</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== VALORES & MISSÃO ===== -->
+<section class="section valores" id="valores" data-screen-label="Valores" aria-labelledby="valores-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">↗</span> Missão & Valores</span></div>
+        <h2 id="valores-title" class="display-lg">O que nos<br/><span class="italic-serif">move.</span></h2>
+      </div>
+      <p class="lede">A Trigal existe para provar que pão industrializado é uma escolha, não uma necessidade. Que é possível — e urgente — fazer diferente.</p>
+    </div>
+    <div class="valores__grid">
+      <article class="valor">
+        <div class="valor__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M24 8 Q32 16 32 24 Q32 32 24 40 Q16 32 16 24 Q16 16 24 8Z"/>
+            <line x1="4" y1="24" x2="44" y2="24"/>
+          </svg>
+        </div>
+        <h3 class="valor__title display-sm">Origem</h3>
+        <p class="valor__text">Conhecemos o nome do fazendeiro que planta o trigo. Sabemos a altitude do moinho. Rastreamos cada ingrediente até a fonte — porque pão honesto começa antes da farinha.</p>
+      </article>
+      <article class="valor">
+        <div class="valor__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M8 40 L8 20 Q8 8 24 8 Q40 8 40 20 L40 40"/>
+            <path d="M16 40 L16 28 Q16 20 24 20 Q32 20 32 28 L32 40"/>
+            <line x1="4" y1="40" x2="44" y2="40"/>
+          </svg>
+        </div>
+        <h3 class="valor__title display-sm">Processo</h3>
+        <p class="valor__text">Não usamos fermento industrial, melhoradores ou aditivos. Só farinha, água, sal e tempo. O processo lento não é nostalgia — é a única forma de fazer pão que vale a pena comer.</p>
+      </article>
+      <article class="valor">
+        <div class="valor__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="24" cy="18" r="8"/>
+            <circle cx="10" cy="34" r="6"/>
+            <circle cx="38" cy="34" r="6"/>
+            <line x1="17" y1="24" x2="13" y2="29"/>
+            <line x1="31" y1="24" x2="35" y2="29"/>
+          </svg>
+        </div>
+        <h3 class="valor__title display-sm">Comunidade</h3>
+        <p class="valor__text">A padaria é um lugar de encontro. Formamos padeiros, doamos o excedente, compramos de pequenos produtores. Acreditamos que um negócio de bairro tem responsabilidade com o bairro.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MÉTODO ===== -->
+<section class="section metodo" id="metodo" data-screen-label="03 Método" aria-labelledby="metodo-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row">
+          <span class="eyebrow"><span class="num">02</span> O Método</span>
+        </div>
+        <h2 id="metodo-title" class="display-lg">Setenta e duas<br/><span class="italic-serif">horas de paciência.</span></h2>
+      </div>
+      <p class="lede">Cada pão da Trigal nasce de um processo lento, vivo e irreproduzível. Não usamos fermento industrial, melhoradores ou aceleradores. Só tempo — e o trabalho que ele exige.</p>
+    </div>
+    <ol class="metodo__steps" aria-label="Etapas do processo de panificação">
+      <li class="step">
+        <div class="step__num" aria-hidden="true">01</div>
+        <div class="step__time">— 4h00</div>
+        <h3 class="step__title display-sm">Refrescar a <span class="italic-serif">massa madre</span></h3>
+        <p class="step__desc">A levain dorme em câmara fria a 8°C. Antes do sol, alimentamos com farinha integral moída a pedra. Em duas horas ela duplica.</p>
+        <div class="step__bar" aria-hidden="true"><span></span></div>
+      </li>
+      <li class="step">
+        <div class="step__num" aria-hidden="true">02</div>
+        <div class="step__time">— 6h30</div>
+        <h3 class="step__title display-sm">Autólise &amp; <span class="italic-serif">mistura</span></h3>
+        <p class="step__desc">Farinha e água descansam juntas por 40 minutos. O glúten se forma sozinho, sem força. Só então entram a madre e o sal.</p>
+        <div class="step__bar" aria-hidden="true"><span></span></div>
+      </li>
+      <li class="step">
+        <div class="step__num" aria-hidden="true">03</div>
+        <div class="step__time">— 9h00</div>
+        <h3 class="step__title display-sm">Dobras &amp; <span class="italic-serif">descanso</span></h3>
+        <p class="step__desc">A cada 45 minutos, dobramos a massa sobre si mesma. Quatro vezes. A força vem do silêncio entre as dobras.</p>
+        <div class="step__bar" aria-hidden="true"><span></span></div>
+      </li>
+      <li class="step">
+        <div class="step__num" aria-hidden="true">04</div>
+        <div class="step__time">— 18h00 → 06h00</div>
+        <h3 class="step__title display-sm">Frio que <span class="italic-serif">amadurece</span></h3>
+        <p class="step__desc">Doze horas de retarder a 4°C. É aqui que o pão ganha aroma — frutos secos, mel, malte. Sabores que pressa nenhuma alcança.</p>
+        <div class="step__bar" aria-hidden="true"><span></span></div>
+      </li>
+      <li class="step step--final">
+        <div class="step__num" aria-hidden="true">05</div>
+        <div class="step__time">— 06h30</div>
+        <h3 class="step__title display-sm">Forno a <span class="italic-serif">lenha</span></h3>
+        <p class="step__desc">240°C de pedra refratária aquecida com lenha de eucalipto. A casca canta ao sair — chamamos de canto da crosta.</p>
+        <div class="step__bar" aria-hidden="true"><span style="background:var(--terra)"></span></div>
+      </li>
+    </ol>
+    <div class="metodo__quote">
+      <span class="quote__mark" aria-hidden="true">"</span>
+      <p class="quote__text italic-serif">O pão não pertence a quem o faz. <br/>Pertence ao tempo que se dá a ele.</p>
+      <p class="quote__attr">— Helena Vargas, padeira-mestra</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CARDÁPIO ===== -->
+<section class="section cardapio" id="cardapio" data-screen-label="04 Cardápio" aria-labelledby="cardapio-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">03</span> Cardápio</span></div>
+        <h2 id="cardapio-title" class="display-lg">A casa,<br/>em <span class="italic-serif">pães</span>.</h2>
+      </div>
+      <p class="lede">Quatro famílias, dezessete pães. Tudo o que sai do forno entre 06h e 18h, todos os dias. As fornadas se esgotam — aviso por SMS para quem se inscreve.</p>
+    </div>
+    <div class="menu">
+      <article class="menu__family">
+        <header class="menu__header">
+          <span class="menu__letter" aria-hidden="true">A</span>
+          <h3 class="menu__title display-md">Pães de <span class="italic-serif">forma rústica</span></h3>
+        </header>
+        <ul class="menu__items">
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Country boule<em class="item__note">trigo, centeio 20%</em></div><span class="item__weight">800g</span><span class="item__price">R$ 38</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Centeio integral 100%<em class="item__note">denso, semente girassol</em></div><span class="item__weight">1kg</span><span class="item__price">R$ 52</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Tourte de seigle<em class="item__note">centeio escuro à francesa</em></div><span class="item__weight">900g</span><span class="item__price">R$ 46</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Pão da casa<em class="item__note">trigo branco, longa fermentação</em></div><span class="item__weight">600g</span><span class="item__price">R$ 32</span></li>
+        </ul>
+      </article>
+      <article class="menu__family">
+        <header class="menu__header">
+          <span class="menu__letter" aria-hidden="true">B</span>
+          <h3 class="menu__title display-md">Folhados &amp; <span class="italic-serif">amanteigados</span></h3>
+        </header>
+        <ul class="menu__items">
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Croissant manteiga<em class="item__note">manteiga francesa, 81% gordura</em></div><span class="item__weight">90g</span><span class="item__price">R$ 18</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Pain au chocolat<em class="item__note">chocolate Valrhona 66%</em></div><span class="item__weight">100g</span><span class="item__price">R$ 22</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Kouign-amann<em class="item__note">caramelo de manteiga, fim de semana</em></div><span class="item__weight">110g</span><span class="item__price">R$ 24</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Brioche feuilletée<em class="item__note">camadas amanteigadas, sal de Guérande</em></div><span class="item__weight">120g</span><span class="item__price">R$ 20</span></li>
+        </ul>
+      </article>
+      <article class="menu__family">
+        <header class="menu__header">
+          <span class="menu__letter" aria-hidden="true">C</span>
+          <h3 class="menu__title display-md">Pães <span class="italic-serif">de mesa</span></h3>
+        </header>
+        <ul class="menu__items">
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Baguette tradition<em class="item__note">três horas de pré-fermento</em></div><span class="item__weight">280g</span><span class="item__price">R$ 16</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Ciabatta semolina<em class="item__note">trigo duro, alvéolos largos</em></div><span class="item__weight">350g</span><span class="item__price">R$ 19</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Focaccia di Recco<em class="item__note">azeite Olímpia, alecrim fresco</em></div><span class="item__weight">400g</span><span class="item__price">R$ 28</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Pão de queijo serra<em class="item__note">canastra, polvilho azedo</em></div><span class="item__weight">6 unid.</span><span class="item__price">R$ 24</span></li>
+        </ul>
+      </article>
+      <article class="menu__family">
+        <header class="menu__header">
+          <span class="menu__letter" aria-hidden="true">D</span>
+          <h3 class="menu__title display-md">Doces da <span class="italic-serif">manhã</span></h3>
+        </header>
+        <ul class="menu__items">
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Cinnamon roll cardamomo<em class="item__note">receita escandinava</em></div><span class="item__weight">130g</span><span class="item__price">R$ 22</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Canelé bordelais<em class="item__note">baunilha, rum, caramelo escuro</em></div><span class="item__weight">80g</span><span class="item__price">R$ 14</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Tarte du jour<em class="item__note">fruta da estação</em></div><span class="item__weight">fatia</span><span class="item__price">R$ 26</span></li>
+          <li class="item"><div class="item__name"><span class="item__bullet" aria-hidden="true"></span>Pastel de nata<em class="item__note">creme queimado no maçarico</em></div><span class="item__weight">90g</span><span class="item__price">R$ 12</span></li>
+        </ul>
+      </article>
+    </div>
+    <p class="cardapio__note">
+      <em class="italic-serif">Fornadas:</em> 06h · 09h · 12h · 16h.<br/>
+      Pães de assinatura por encomenda — entregamos a partir de 5 unidades em São Paulo.
+    </p>
+  </div>
+</section>
+
+<!-- ===== PADEIROS ===== -->
+<section class="section padeiros" id="padeiros" data-screen-label="05 Padeiros" aria-labelledby="padeiros-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">04</span> A Equipe</span></div>
+        <h2 id="padeiros-title" class="display-lg">Quem<br/><span class="italic-serif">põe a mão</span> na massa.</h2>
+      </div>
+      <p class="lede">Sete pessoas. Três turnos. Uma única madre que viaja entre eles desde 2014. A Trigal não tem chefe — tem um forno que decide.</p>
+    </div>
+    <div class="padeiros__grid">
+      <article class="padeiro">
+        <img src="assets/img-helena.png" alt="Helena Vargas, padeira-mestra e sócia-fundadora da Trigal" loading="lazy" width="600" height="750" style="width:100%;aspect-ratio:4/5;object-fit:cover;"/>
+        <div class="padeiro__caption">
+          <h4 class="padeiro__name">Helena Vargas</h4>
+          <span class="padeiro__role">Padeira-mestra · sócia-fundadora</span>
+          <p class="padeiro__bio">Aprendeu em Lyon, voltou para o Brasil em 2013. Mantém a madre <em class="italic-serif">Olga</em> viva há onze anos.</p>
+        </div>
+      </article>
+      <article class="padeiro">
+        <img src="assets/img-tiago.jpg" alt="Tiago Andrade, forneiro do turno da madrugada" loading="lazy" width="600" height="750" style="width:100%;aspect-ratio:4/5;object-fit:cover;"/>
+        <div class="padeiro__caption">
+          <h4 class="padeiro__name">Tiago Andrade</h4>
+          <span class="padeiro__role">Forneiro · turno da madrugada</span>
+          <p class="padeiro__bio">Acende o forno às 03h47 todos os dias. Diz que a lenha de eucalipto canta diferente conforme a umidade do ar.</p>
+        </div>
+      </article>
+      <article class="padeiro">
+        <img src="assets/img-mariana.png" alt="Mariana Okamoto, responsável pelos folhados e viennoiserie" loading="lazy" width="600" height="750" style="width:100%;aspect-ratio:4/5;object-fit:cover;"/>
+        <div class="padeiro__caption">
+          <h4 class="padeiro__name">Mariana Okamoto</h4>
+          <span class="padeiro__role">Folhados &amp; viennoiserie</span>
+          <p class="padeiro__bio">Ex-pâtissière do Le Cordon Bleu Paris. Faz a laminação a 16°C, sempre.</p>
+        </div>
+      </article>
+      <article class="padeiro">
+        <img src="assets/img-jose.jpg" alt="José Carlos e equipe, responsáveis pela modelagem e salão" loading="lazy" width="600" height="750" style="width:100%;aspect-ratio:4/5;object-fit:cover;"/>
+        <div class="padeiro__caption">
+          <h4 class="padeiro__name">José Carlos &amp; equipe</h4>
+          <span class="padeiro__role">Modelagem &amp; salão</span>
+          <p class="padeiro__bio">Quatro pessoas que recebem você no balcão e moldam, no fundo, cerca de 600 pães por dia.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HISTÓRIA ===== -->
+<section class="section historia" id="historia" data-screen-label="06 História" aria-labelledby="historia-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">05</span> A casa</span></div>
+        <h2 id="historia-title" class="display-lg">Onze<br/><span class="italic-serif">anos</span> de forno aceso.</h2>
+      </div>
+      <p class="lede">A Trigal nasceu numa garagem da Vila Madalena, em 2014, com um forno de barro improvisado e três sacos de farinha. Hoje somos uma pequena padaria de bairro — e queremos seguir assim.</p>
+    </div>
+    <ol class="timeline" aria-label="Linha do tempo da Trigal">
+      <li class="tl">
+        <div class="tl__year">2014</div>
+        <div class="tl__body">
+          <h4 class="tl__title">A garagem na Fradique Coutinho</h4>
+          <p>Helena e Marcos abrem a primeira fornada. Vendem pão pela janela aos sábados. Madre <em class="italic-serif">Olga</em> nasce em maio.</p>
+        </div>
+      </li>
+      <li class="tl">
+        <div class="tl__year">2017</div>
+        <div class="tl__body">
+          <h4 class="tl__title">Loja da Aspicuelta</h4>
+          <p>Mudança para o sobrado de 1928, restaurado com madeira de demolição. Forno a lenha construído a quatro mãos com mestre português.</p>
+        </div>
+      </li>
+      <li class="tl">
+        <div class="tl__year">2019</div>
+        <div class="tl__body">
+          <h4 class="tl__title">Moinho próprio</h4>
+          <p>Compramos um moinho de pedra Mockmill. Começamos a comprar trigo direto de pequenos produtores no Paraná.</p>
+        </div>
+      </li>
+      <li class="tl">
+        <div class="tl__year">2022</div>
+        <div class="tl__body">
+          <h4 class="tl__title">Selo Pão Verdadeiro</h4>
+          <p>Certificação Real Bread Brasil. Zero aditivos, zero melhoradores, mínimo 8h de fermentação em todos os pães.</p>
+        </div>
+      </li>
+      <li class="tl">
+        <div class="tl__year">2025</div>
+        <div class="tl__body">
+          <h4 class="tl__title">A escola Trigal</h4>
+          <p>Abrimos a escola de fermentação natural no andar de cima. Turmas de seis pessoas, aos sábados pela manhã.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== GALERIA ===== -->
+<section class="section galeria" id="galeria" data-screen-label="07 Galeria" aria-labelledby="galeria-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">06</span> Diário visual</span></div>
+        <h2 id="galeria-title" class="display-lg">A casa,<br/><span class="italic-serif">por dentro.</span></h2>
+      </div>
+      <p class="lede">Fotografias do dia a dia, publicadas em <a class="link" href="#" aria-label="Instagram @trigal.padaria">@trigal.padaria</a>. Arraste qualquer imagem para um quadro abaixo.</p>
+    </div>
+    <div class="galeria__grid">
+      <img src="assets/img-g1-forno.jpg" id="g1" class="g g--tall" alt="Forno a lenha aceso às 4 da manhã" loading="lazy" style="width:100%;height:100%;object-fit:cover;"/>
+      <img src="assets/img-g2-crosta.jpg" id="g2" class="g g--wide" alt="Crosta do pão country boule recém saído do forno" loading="lazy" style="width:100%;height:100%;object-fit:cover;"/>
+      <img src="assets/img-g3-madre.jpg" id="g3" class="g" alt="Madre Olga — levain da Trigal desde 2014" loading="lazy" style="width:100%;height:100%;object-fit:cover;"/>
+      <img src="assets/img-g4-modelagem.jpg" id="g4" class="g" alt="Modelagem dos pães — 600 unidades por dia" loading="lazy" style="width:100%;height:100%;object-fit:cover;"/>
+      <img src="assets/img-g5-maos.jpg" id="g5" class="g g--tall" alt="Mãos na farinha — processo de modelagem" loading="lazy" style="width:100%;height:100%;object-fit:cover;"/>
+      <img src="assets/img-g6-salao.jpg" id="g6" class="g g--wide" alt="Salão da Trigal às 7 da manhã — primeira fornada" loading="lazy" style="width:100%;height:100%;object-fit:cover;"/>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IMPRENSA ===== -->
+<section class="section imprensa" id="imprensa" data-screen-label="08 Imprensa" aria-labelledby="imprensa-title">
+  <div class="container">
+    <div class="eyebrow-row">
+      <span class="eyebrow"><span class="num">07</span> Imprensa &amp; depoimentos</span>
+    </div>
+    <div class="imprensa__carousel" role="region" aria-label="Depoimentos da imprensa" aria-roledescription="carrossel">
+      <div class="imprensa__track" id="imprensa-track">
+        <figure class="quote-card" role="group" aria-roledescription="slide">
+          <blockquote class="display-sm italic-serif">"Provavelmente o melhor pão de fermentação natural de São Paulo — e talvez do Brasil."</blockquote>
+          <figcaption><strong>Folha · Comida</strong> · 2024</figcaption>
+        </figure>
+        <figure class="quote-card" role="group" aria-roledescription="slide">
+          <blockquote class="display-sm italic-serif">"A Trigal redesenhou o que pão de bairro pode ser: técnica francesa, alma paulistana."</blockquote>
+          <figcaption><strong>Veja SP</strong> · 2023</figcaption>
+        </figure>
+        <figure class="quote-card" role="group" aria-roledescription="slide">
+          <blockquote class="display-sm italic-serif">"Helena Vargas é a padeira que está formando uma geração."</blockquote>
+          <figcaption><strong>Casa Vogue</strong> · 2025</figcaption>
+        </figure>
+        <figure class="quote-card" role="group" aria-roledescription="slide">
+          <blockquote class="display-sm italic-serif">"Entrar na Trigal às 7h é uma das melhores experiências gastronômicas de São Paulo."</blockquote>
+          <figcaption><strong>Estadão Paladar</strong> · 2024</figcaption>
+        </figure>
+        <figure class="quote-card" role="group" aria-roledescription="slide">
+          <blockquote class="display-sm italic-serif">"O croissant da Mariana Okamoto é o melhor fora da França. Ponto final."</blockquote>
+          <figcaption><strong>O Globo · Ela</strong> · 2023</figcaption>
+        </figure>
+        <figure class="quote-card" role="group" aria-roledescription="slide">
+          <blockquote class="display-sm italic-serif">"Where design meets dough — São Paulo's Trigal is the bakery the world should know."</blockquote>
+          <figcaption><strong>Wallpaper*</strong> · 2024</figcaption>
+        </figure>
+      </div>
+      <div class="imprensa__controls">
+        <button class="carousel-btn" id="carousel-prev" aria-label="Depoimento anterior">←</button>
+        <div class="carousel-dots" role="tablist" aria-label="Selecionar depoimento">
+          <button class="carousel-dot is-active" role="tab" aria-selected="true" aria-label="Depoimento 1"></button>
+          <button class="carousel-dot" role="tab" aria-selected="false" aria-label="Depoimento 2"></button>
+          <button class="carousel-dot" role="tab" aria-selected="false" aria-label="Depoimento 3"></button>
+        </div>
+        <button class="carousel-btn" id="carousel-next" aria-label="Próximo depoimento">→</button>
+      </div>
+    </div>
+    <div class="imprensa__logos" aria-label="Veículos de imprensa">
+      <span>Folha de S.Paulo</span>
+      <span>Veja SP</span>
+      <span>Casa Vogue</span>
+      <span>O Globo</span>
+      <span>Estadão Paladar</span>
+      <span>Wallpaper*</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRÊMIOS & CERTIFICAÇÕES ===== -->
+<section class="section premios" id="premios" data-screen-label="Prêmios" aria-labelledby="premios-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">↗</span> Reconhecimentos</span></div>
+        <h2 id="premios-title" class="display-lg">Onze anos de<br/><span class="italic-serif">trabalho reconhecido.</span></h2>
+      </div>
+      <p class="lede">Não fazemos pão para ganhar prêmios. Mas quando o trabalho honesto é reconhecido, celebramos — e voltamos ao forno.</p>
+    </div>
+    <div class="premios__grid">
+      <article class="premio">
+        <div class="premio__year">2025</div>
+        <div class="premio__body">
+          <div class="premio__badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.2">
+              <circle cx="16" cy="14" r="10"/>
+              <path d="M10 22 L8 30 L16 26 L24 30 L22 22"/>
+            </svg>
+          </div>
+          <h3 class="premio__title">Guia Michelin</h3>
+          <p class="premio__sub">Bib Gourmand · São Paulo</p>
+          <p class="premio__desc">Reconhecimento pela excelência e custo-benefício excepcional. Primeira padaria artesanal de SP a receber a distinção.</p>
+        </div>
+      </article>
+      <article class="premio">
+        <div class="premio__year">2024</div>
+        <div class="premio__body">
+          <div class="premio__badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M16 4 L19 12 L28 12 L21 18 L24 26 L16 21 L8 26 L11 18 L4 12 L13 12 Z"/>
+            </svg>
+          </div>
+          <h3 class="premio__title">Veja Comer & Beber</h3>
+          <p class="premio__sub">Melhor Padaria · São Paulo 2024</p>
+          <p class="premio__desc">Eleita a melhor padaria artesanal de São Paulo pelo júri especializado da maior premiação gastronômica do Brasil.</p>
+        </div>
+      </article>
+      <article class="premio">
+        <div class="premio__year">2023</div>
+        <div class="premio__body">
+          <div class="premio__badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.2">
+              <rect x="6" y="8" width="20" height="16" rx="2"/>
+              <path d="M11 8 L11 4 M21 8 L21 4"/>
+              <line x1="6" y1="14" x2="26" y2="14"/>
+            </svg>
+          </div>
+          <h3 class="premio__title">Real Bread Brasil</h3>
+          <p class="premio__sub">Certificação de Pão Verdadeiro</p>
+          <p class="premio__desc">Certificação internacional que atesta: zero aditivos, fermentação natural exclusiva, ingredientes rastreáveis da origem ao balcão.</p>
+        </div>
+      </article>
+      <article class="premio">
+        <div class="premio__year">2022</div>
+        <div class="premio__body">
+          <div class="premio__badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.2">
+              <circle cx="16" cy="16" r="12"/>
+              <path d="M12 16 L15 19 L20 13"/>
+            </svg>
+          </div>
+          <h3 class="premio__title">Estadão Paladar</h3>
+          <p class="premio__sub">Top 10 Padarias do Brasil</p>
+          <p class="premio__desc">Reconhecida entre as dez melhores padarias artesanais do país, com destaque para o country boule e o processo de fermentação.</p>
+        </div>
+      </article>
+      <article class="premio">
+        <div class="premio__year">2020</div>
+        <div class="premio__body">
+          <div class="premio__badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M8 28 L8 16 Q8 6 16 6 Q24 6 24 16 L24 28"/>
+              <line x1="4" y1="28" x2="28" y2="28"/>
+            </svg>
+          </div>
+          <h3 class="premio__title">Wallpaper* Magazine</h3>
+          <p class="premio__sub">Best Bakery · Latin America</p>
+          <p class="premio__desc">Destaque internacional pela arquitetura do espaço, identidade visual e qualidade do produto — "onde design e pão se encontram".</p>
+        </div>
+      </article>
+      <article class="premio">
+        <div class="premio__year">2018</div>
+        <div class="premio__body">
+          <div class="premio__badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M16 4 C10 4 6 8 6 14 C6 20 10 24 16 28 C22 24 26 20 26 14 C26 8 22 4 16 4Z"/>
+              <path d="M16 10 C13 10 11 12 11 15 C11 18 13 20 16 22 C19 20 21 18 21 15 C21 12 19 10 16 10Z"/>
+            </svg>
+          </div>
+          <h3 class="premio__title">Casa Vogue Brasil</h3>
+          <p class="premio__sub">Espaço do Ano · São Paulo</p>
+          <p class="premio__desc">Premiada pelo projeto de interiores que integra forno a lenha, balcão de madeira e luz natural — "uma padaria que é também uma obra".</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ESCOLA TRIGAL ===== -->
+<section class="section escola" id="escola" data-screen-label="Escola" aria-labelledby="escola-title">
+  <div class="container">
+    <div class="escola__grid">
+      <div class="escola__copy">
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">↗</span> Escola Trigal</span></div>
+        <h2 id="escola-title" class="display-lg">Aprenda a fazer<br/><span class="italic-serif">pão de verdade.</span></h2>
+        <p class="lede">Workshops práticos conduzidos por Helena Vargas e equipe. Do iniciante ao profissional — aprenda fermentação natural, modelagem, laminação e gestão de forno a lenha.</p>
+        <div class="escola__cta">
+          <a href="mailto:escola@trigal.com.br" class="btn btn--filled">Ver próximas turmas <span class="arrow">→</span></a>
+          <a href="mailto:escola@trigal.com.br" class="btn">escola@trigal.com.br</a>
+        </div>
+      </div>
+      <div class="escola__cursos">
+        <article class="curso">
+          <div class="curso__header">
+            <span class="curso__nivel">Iniciante</span>
+            <span class="curso__duracao">1 dia · 8h</span>
+          </div>
+          <h3 class="curso__title">Primeiro Pão</h3>
+          <p class="curso__desc">Introdução à fermentação natural. Você sai com um pão feito por suas mãos e a receita da madre para levar para casa.</p>
+          <div class="curso__footer">
+            <span class="curso__vagas">Máx. 8 pessoas</span>
+            <span class="curso__preco">R$ 380</span>
+          </div>
+        </article>
+        <article class="curso">
+          <div class="curso__header">
+            <span class="curso__nivel">Intermediário</span>
+            <span class="curso__duracao">2 dias · 16h</span>
+          </div>
+          <h3 class="curso__title">Pães Rústicos</h3>
+          <p class="curso__desc">Country boule, centeio, tourte de seigle. Autólise, dobras, retarder e gestão de forno. Para quem já faz pão e quer ir mais fundo.</p>
+          <div class="curso__footer">
+            <span class="curso__vagas">Máx. 6 pessoas</span>
+            <span class="curso__preco">R$ 680</span>
+          </div>
+        </article>
+        <article class="curso">
+          <div class="curso__header">
+            <span class="curso__nivel">Avançado</span>
+            <span class="curso__duracao">3 dias · 24h</span>
+          </div>
+          <h3 class="curso__title">Viennoiserie</h3>
+          <p class="curso__desc">Croissant, pain au chocolat, kouign-amann. Laminação a frio, manteiga francesa, técnica de Mariana Okamoto. Para profissionais.</p>
+          <div class="curso__footer">
+            <span class="curso__vagas">Máx. 4 pessoas</span>
+            <span class="curso__preco">R$ 1.200</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SUSTENTABILIDADE ===== -->
+<section class="section sustentabilidade" id="sustentabilidade" data-screen-label="Sustentabilidade" aria-labelledby="sust-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">↗</span> Compromisso</span></div>
+        <h2 id="sust-title" class="display-lg">Fazer bem<br/><span class="italic-serif">sem deixar rastro.</span></h2>
+      </div>
+      <p class="lede">Pão artesanal já é, por natureza, mais sustentável. Mas fomos além — cada decisão da Trigal considera o impacto no bairro, na cidade e no planeta.</p>
+    </div>
+    <div class="sust__grid">
+      <article class="sust__item">
+        <div class="sust__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M20 4 C12 4 6 10 6 18 C6 28 20 36 20 36 C20 36 34 28 34 18 C34 10 28 4 20 4Z"/>
+            <path d="M14 18 C14 14 17 12 20 12 C23 12 26 14 26 18"/>
+          </svg>
+        </div>
+        <h3 class="sust__title">Farinha local</h3>
+        <p class="sust__text">100% do trigo vem do Moinho Globo, em Mogi das Cruzes — 80km de distância. Grãos vivos, moídos a pedra, sem branqueamento.</p>
+      </article>
+      <article class="sust__item">
+        <div class="sust__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M8 32 L8 16 Q8 8 20 8 Q32 8 32 16 L32 32"/>
+            <path d="M14 32 L14 22 Q14 16 20 16 Q26 16 26 22 L26 32"/>
+            <line x1="4" y1="32" x2="36" y2="32"/>
+          </svg>
+        </div>
+        <h3 class="sust__title">Lenha certificada</h3>
+        <p class="sust__text">Eucalipto de reflorestamento certificado pelo IBAMA. Cada metro cúbico rastreado. O forno a lenha emite 60% menos CO₂ que fornos a gás equivalentes.</p>
+      </article>
+      <article class="sust__item">
+        <div class="sust__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2">
+            <rect x="8" y="16" width="24" height="18" rx="2"/>
+            <path d="M14 16 L14 10 Q14 6 20 6 Q26 6 26 10 L26 16"/>
+            <line x1="16" y1="25" x2="24" y2="25"/>
+          </svg>
+        </div>
+        <h3 class="sust__title">Embalagens compostáveis</h3>
+        <p class="sust__text">Sacos de papel kraft não branqueado, caixas de papelão reciclado, fita de papel. Zero plástico desde 2021. Tudo compostável em 90 dias.</p>
+      </article>
+      <article class="sust__item">
+        <div class="sust__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="20" cy="20" r="14"/>
+            <path d="M14 20 L18 24 L26 16"/>
+          </svg>
+        </div>
+        <h3 class="sust__title">Zero desperdício</h3>
+        <p class="sust__text">Pão do dia anterior vira farinha de rosca, croutons ou doação. Parceria com o Banco de Alimentos SP — 100% do excedente é redistribuído.</p>
+      </article>
+      <article class="sust__item">
+        <div class="sust__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="20" cy="14" r="6"/>
+            <circle cx="10" cy="28" r="5"/>
+            <circle cx="30" cy="28" r="5"/>
+            <line x1="15" y1="19" x2="12" y2="24"/>
+            <line x1="25" y1="19" x2="28" y2="24"/>
+          </svg>
+        </div>
+        <h3 class="sust__title">Formação de padeiros</h3>
+        <p class="sust__text">Programa anual de formação para jovens de 18 a 25 anos em situação de vulnerabilidade. 12 padeiros formados desde 2019, 8 empregados no setor.</p>
+      </article>
+      <article class="sust__item">
+        <div class="sust__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M6 34 L6 20 Q6 10 20 10 Q34 10 34 20 L34 34"/>
+            <path d="M12 34 L12 24 Q12 18 20 18 Q28 18 28 24 L28 34"/>
+            <line x1="2" y1="34" x2="38" y2="34"/>
+          </svg>
+        </div>
+        <h3 class="sust__title">Compra local</h3>
+        <p class="sust__text">80% dos insumos vêm de fornecedores a menos de 300km. Manteiga de Minas, sal do Nordeste, ovos de granja familiar em Cotia. Dinheiro que fica no Brasil.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ENCOMENDAS ===== -->
+<section class="section encomendas" id="encomendas" data-screen-label="10 Encomendas" aria-labelledby="encomendas-title">
+  <div class="container encomendas__grid">
+    <div class="encomendas__copy">
+      <div class="eyebrow-row"><span class="eyebrow"><span class="num">09</span> Encomendas &amp; eventos</span></div>
+      <h2 id="encomendas-title" class="display-lg">Para a sua<br/><span class="italic-serif">mesa grande.</span></h2>
+      <p class="lede">Casamentos, jantares, abertura de loja, mesa de café no escritório. Trabalhamos com pedidos a partir de 20 pessoas, com entrega em São Paulo capital.</p>
+      <div class="encomendas__cta">
+        <a href="#" class="btn btn--filled">Solicitar orçamento <span class="arrow">→</span></a>
+        <a href="mailto:encomendas@trigal.com.br" class="btn">encomendas@trigal.com.br</a>
+      </div>
+    </div>
+    <ul class="encomendas__list" aria-label="Tipos de encomenda">
+      <li><span aria-hidden="true">—</span> Mesa de café da manhã</li>
+      <li><span aria-hidden="true">—</span> Cestas de natal &amp; fim de ano</li>
+      <li><span aria-hidden="true">—</span> Bolos comemorativos sob encomenda</li>
+      <li><span aria-hidden="true">—</span> Pães grandes para jantares (até 3kg)</li>
+      <li><span aria-hidden="true">—</span> Workshops corporativos</li>
+      <li><span aria-hidden="true">—</span> Cardápio personalizado para casamentos</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== VISITE ===== -->
+<section class="section visite" id="visite" data-screen-label="11 Visite" aria-labelledby="visite-title">
+  <div class="container">
+    <div class="visite__grid">
+      <div class="visite__copy">
+        <div class="eyebrow-row"><span class="eyebrow"><span class="num">10</span> Visite</span></div>
+        <h2 id="visite-title" class="display-lg">Vila<br/><span class="italic-serif">Madalena.</span></h2>
+        <address class="visite__addr">
+          R. Aspicuelta, 478<br/>
+          Vila Madalena · São Paulo<br/>
+          CEP 05433-010
+        </address>
+        <a href="https://maps.google.com/?q=R.+Aspicuelta,+478,+Vila+Madalena,+São+Paulo" target="_blank" rel="noopener noreferrer" class="btn">Como chegar <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="visite__right">
+        <dl class="visite__hours" aria-label="Horários de funcionamento">
+          <div class="hour">
+            <dt>Terça a sexta</dt>
+            <dd>06h <span class="dash" aria-hidden="true">—</span> 19h</dd>
+          </div>
+          <div class="hour">
+            <dt>Sábado</dt>
+            <dd>06h <span class="dash" aria-hidden="true">—</span> 16h</dd>
+          </div>
+          <div class="hour">
+            <dt>Domingo</dt>
+            <dd>07h <span class="dash" aria-hidden="true">—</span> 13h</dd>
+          </div>
+          <div class="hour hour--off">
+            <dt>Segunda</dt>
+            <dd>fechado · forno descansa</dd>
+          </div>
+        </dl>
+        <!-- Mapa embed placeholder -->
+        <div class="visite__map" aria-label="Mapa de localização da Trigal">
+          <div class="visite__map-inner">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+            <p>R. Aspicuelta, 478<br/>Vila Madalena</p>
+            <a href="https://maps.google.com/?q=R.+Aspicuelta,+478,+Vila+Madalena,+São+Paulo" target="_blank" rel="noopener noreferrer" class="btn btn--filled" style="margin-top:16px">Abrir no Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="section newsletter" id="newsletter" data-screen-label="12 Newsletter" aria-labelledby="newsletter-title">
+  <div class="container newsletter__inner">
+    <h2 id="newsletter-title" class="display-lg">Receba o<br/><span class="italic-serif">bilhete da fornada.</span></h2>
+    <p class="lede">Toda sexta, um aviso curto: o que sai do forno no fim de semana, farinha nova, pães raros, vagas na escola. Sem ruído.</p>
+    <form class="newsletter__form" onsubmit="event.preventDefault(); this.querySelector('.newsletter__msg').classList.add('is-on');" aria-label="Formulário de inscrição na newsletter">
+      <input type="email" required placeholder="seu e-mail" aria-label="Seu endereço de e-mail" autocomplete="email" />
+      <button type="submit" class="btn btn--filled">Assinar <span class="arrow" aria-hidden="true">→</span></button>
+      <span class="newsletter__msg" role="status" aria-live="polite">✓ Bem-vindo. Você recebe o próximo bilhete na sexta.</span>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-screen-label="Footer" role="contentinfo">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#hero" class="footer__logo" aria-label="Trigal — voltar ao topo">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <path d="M16 3 L20 11 L29 12 L22.5 18 L24 27 L16 22.5 L8 27 L9.5 18 L3 12 L12 11 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="16" cy="16" r="2" fill="currentColor"/>
+        </svg>
+        <span class="display-sm">Trigal<span style="color:var(--terra)" aria-hidden="true">.</span></span>
+      </a>
+      <p>Padaria de fermentação natural<br/>desde 2014, Vila Madalena.</p>
+      <div class="footer__social" aria-label="Redes sociais">
+        <a href="https://instagram.com/trigal.padaria" target="_blank" rel="noopener noreferrer" aria-label="Instagram @trigal.padaria">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://facebook.com/trigalpadaria" target="_blank" rel="noopener noreferrer" aria-label="Facebook Trigal Padaria">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/5511930000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Trigal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+      <div class="footer__award" aria-label="Michelin Bib Gourmand 2025">
+        <svg viewBox="0 0 20 20" width="14" height="14" fill="var(--terra)" aria-hidden="true"><path d="M10 2l2.4 4.8 5.3.8-3.8 3.7.9 5.2L10 14l-4.8 2.5.9-5.2L2.3 7.6l5.3-.8z"/></svg>
+        <span>Michelin Bib Gourmand 2025</span>
+      </div>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h5>A Padaria</h5>
+        <a href="#metodo">Método</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#padeiros">Padeiros</a>
+        <a href="#historia">A Casa</a>
+        <a href="#galeria">Galeria</a>
+      </div>
+      <div>
+        <h5>Institucional</h5>
+        <a href="#valores">Missão & Valores</a>
+        <a href="#premios">Prêmios</a>
+        <a href="#escola">Escola Trigal</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#imprensa">Imprensa</a>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <a href="mailto:ola@trigal.com.br">ola@trigal.com.br</a>
+        <a href="tel:+551130000000">+55 11 3000-0000</a>
+        <a href="mailto:encomendas@trigal.com.br">encomendas@trigal.com.br</a>
+        <a href="mailto:escola@trigal.com.br">escola@trigal.com.br</a>
+        <a href="https://instagram.com/trigal.padaria" target="_blank" rel="noopener noreferrer">@trigal.padaria</a>
+      </div>
+      <div>
+        <h5>Visitas</h5>
+        <a href="#visite">R. Aspicuelta, 478</a>
+        <a href="#visite">Vila Madalena · SP</a>
+        <a href="#visite">Ter–Sex: 06h–19h</a>
+        <a href="#visite">Sáb: 06h–16h</a>
+        <a href="#visite">Dom: 07h–13h</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="footer__bottom-left">
+      <span>© 2026 Trigal Padaria Artesanal Ltda.</span>
+      <span>CNPJ 22.181.704/0001-08</span>
+    </div>
+    <div class="footer__bottom-center">
+      <span>Certificação Real Bread Brasil</span>
+      <span>·</span>
+      <span>Michelin Bib Gourmand 2025</span>
+      <span>·</span>
+      <span>Veja Comer & Beber 2024</span>
+    </div>
+    <div class="footer__bottom-right">
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Termos de Uso</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/scroll.js" defer></script>
+<script src="assets/enhancements.js" defer></script>
+
+</body>
+</html>

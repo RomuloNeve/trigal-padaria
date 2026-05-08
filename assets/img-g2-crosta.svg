@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#2a1808"/>
+      <stop offset="100%" stop-color="#0a0604"/>
+    </radialGradient>
+    <radialGradient id="bread-light" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e8943a" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e8943a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crust-top" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#d4843f"/>
+      <stop offset="60%" stop-color="#c9763a"/>
+      <stop offset="100%" stop-color="#8b4a1a"/>
+    </radialGradient>
+    <filter id="blur-heavy"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur-soft"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="sharp"><feConvolveMatrix order="3" kernelMatrix="0 -0.5 0 -0.5 3 -0.5 0 -0.5 0"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#bread-light)"/>
+
+  <!-- Dramatic side lighting -->
+  <ellipse cx="100" cy="250" rx="200" ry="300" fill="#e8943a" opacity="0.06" filter="url(#blur-heavy)"/>
+
+  <!-- Wooden board / surface -->
+  <rect x="0" y="340" width="800" height="160" fill="#1a0e06"/>
+  <!-- Wood grain -->
+  <path d="M0 355 Q200 350 400 357 Q600 363 800 355" stroke="#2a1208" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M0 370 Q150 365 300 372 Q500 378 800 368" stroke="#2a1208" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M0 385 Q250 380 500 387 Q650 390 800 383" stroke="#2a1208" stroke-width="0.8" fill="none" opacity="0.3"/>
+  <path d="M0 400 Q100 395 200 402 Q400 408 800 398" stroke="#2a1208" stroke-width="0.8" fill="none" opacity="0.3"/>
+  <!-- Board edge highlight -->
+  <rect x="0" y="340" width="800" height="3" fill="#3a2010" opacity="0.6"/>
+
+  <!-- Bread shadow on board -->
+  <ellipse cx="400" cy="355" rx="280" ry="35" fill="#0a0604" opacity="0.7" filter="url(#blur-soft)"/>
+
+  <!-- Main bread loaf — country boule -->
+  <!-- Bottom/base -->
+  <ellipse cx="400" cy="345" rx="270" ry="55" fill="#5a2a08"/>
+  <!-- Main body -->
+  <ellipse cx="400" cy="295" rx="260" ry="100" fill="#8b4a1a"/>
+  <!-- Upper crust -->
+  <ellipse cx="400" cy="268" rx="248" ry="88" fill="url(#crust-top)"/>
+  <!-- Top highlight -->
+  <ellipse cx="400" cy="248" rx="230" ry="72" fill="#d4843f"/>
+  <!-- Crust peak -->
+  <ellipse cx="400" cy="235" rx="200" ry="58" fill="#c9763a"/>
+
+  <!-- Ear / grigne — the signature cut that opens during baking -->
+  <path d="M180 260 Q220 200 280 185 Q340 172 400 175 Q460 172 520 185 Q580 200 620 260" stroke="#5a2a08" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M185 258 Q225 200 283 186 Q342 174 400 177 Q458 174 517 186 Q575 200 615 258" stroke="#e8943a" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- Ear opening — the "canto da crosta" -->
+  <path d="M190 255 Q230 198 286 184 Q344 172 400 175 Q456 172 514 184 Q570 198 610 255" stroke="#ffcc88" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Secondary scoring lines -->
+  <path d="M220 290 Q310 268 400 272 Q490 268 580 290" stroke="#5a2a08" stroke-width="3" fill="none" opacity="0.5"/>
+  <path d="M240 310 Q320 292 400 295 Q480 292 560 310" stroke="#5a2a08" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M260 328 Q330 312 400 315 Q470 312 540 328" stroke="#5a2a08" stroke-width="1.5" fill="none" opacity="0.3"/>
+
+  <!-- Crust texture — flour dusting -->
+  <ellipse cx="320" cy="238" rx="45" ry="18" fill="#f5efe1" opacity="0.12"/>
+  <ellipse cx="420" cy="228" rx="35" ry="14" fill="#f5efe1" opacity="0.1"/>
+  <ellipse cx="500" cy="242" rx="30" ry="12" fill="#f5efe1" opacity="0.09"/>
+  <ellipse cx="260" cy="255" rx="25" ry="10" fill="#f5efe1" opacity="0.08"/>
+
+  <!-- Crust highlight — light catching the ear -->
+  <path d="M195 252 Q235 196 290 182 Q348 170 400 173" stroke="#ffdd88" stroke-width="4" fill="none" opacity="0.25" stroke-linecap="round"/>
+
+  <!-- Crumbs on board -->
+  <circle cx="160" cy="348" r="3" fill="#c9763a" opacity="0.5"/>
+  <circle cx="185" cy="352" r="2" fill="#c9763a" opacity="0.4"/>
+  <circle cx="620" cy="350" r="3" fill="#c9763a" opacity="0.5"/>
+  <circle cx="645" cy="346" r="2" fill="#c9763a" opacity="0.4"/>
+  <circle cx="300" cy="358" r="2.5" fill="#c9763a" opacity="0.35"/>
+  <circle cx="500" cy="356" r="2" fill="#c9763a" opacity="0.35"/>
+  <ellipse cx="220" cy="355" rx="8" ry="3" fill="#c9763a" opacity="0.3"/>
+  <ellipse cx="580" cy="353" rx="6" ry="2.5" fill="#c9763a" opacity="0.3"/>
+
+  <!-- Wheat stalks decoration -->
+  <g opacity="0.35">
+    <line x1="680" y1="340" x2="720" y2="280" stroke="#c9763a" stroke-width="1.5"/>
+    <ellipse cx="720" cy="276" rx="5" ry="9" fill="#c9763a"/>
+    <ellipse cx="714" cy="283" rx="4" ry="7" fill="#c9763a" transform="rotate(-25 714 283)"/>
+    <ellipse cx="726" cy="283" rx="4" ry="7" fill="#c9763a" transform="rotate(25 726 283)"/>
+    <line x1="695" y1="340" x2="730" y2="268" stroke="#c9763a" stroke-width="1.5"/>
+    <ellipse cx="730" cy="264" rx="5" ry="9" fill="#c9763a"/>
+    <ellipse cx="724" cy="271" rx="4" ry="7" fill="#c9763a" transform="rotate(-20 724 271)"/>
+    <ellipse cx="736" cy="271" rx="4" ry="7" fill="#c9763a" transform="rotate(20 736 271)"/>
+  </g>
+
+  <!-- Caption -->
+  <rect x="0" y="460" width="800" height="40" fill="rgba(8,4,2,0.85)"/>
+  <text x="400" y="484" font-family="Georgia, serif" font-size="12" fill="#c9763a" text-anchor="middle" letter-spacing="3" font-style="italic">A crosta canta ao sair do forno</text>
+</svg>
